@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04 17:52",
+ "generated_at": "2026-12-05 02:40",
  "days": 60,
- "cutoff": "2026-10-05",
- "count": 716,
+ "cutoff": "2026-10-06",
+ "count": 729,
  "sources": [
   {
    "source": "잡알리오",
@@ -38,16 +38,16 @@
   },
   {
    "source": "울산광역시",
-   "fetched": 102,
-   "kept": 79,
+   "fetched": 101,
+   "kept": 78,
    "dropped_result_notice": 23,
    "note": "고시공고",
    "error": ""
   },
   {
    "source": "울산 중구",
-   "fetched": 210,
-   "kept": 96,
+   "fetched": 195,
+   "kept": 82,
    "dropped_result_notice": 10,
    "note": "채용공고",
    "error": ""
@@ -134,11 +134,11 @@
   },
   {
    "source": "UNIST",
-   "fetched": 0,
-   "kept": 0,
-   "dropped_result_notice": 0,
-   "note": "",
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.unist.ac.kr', port=443): Read timed out. (read timeout=30)"
+   "fetched": 72,
+   "kept": 14,
+   "dropped_result_notice": 31,
+   "note": "채용공고",
+   "error": ""
   }
  ],
  "jobs": [
@@ -155,7 +155,7 @@
    "category": "",
    "posted": "2026-12-07",
    "deadline": "2026-12-21",
-   "status": "D-17",
+   "status": "D-16",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -284,7 +284,7 @@
    "category": "",
    "posted": "2026-12-04",
    "deadline": "2026-12-17",
-   "status": "D-13",
+   "status": "D-12",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -318,6 +318,22 @@
    "deadline": "2026-12-11",
    "status": "진행중",
    "employment": "무기계약직",
+   "is_target": true
+  },
+  {
+   "id": "unist:312236",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312236&article.offset=0&articleLimit=10",
+   "title": "UNIST 공과대학 에너지화학공학과 계약직(육아휴직 대체인력) 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
    "is_target": true
   },
   {
@@ -659,7 +675,7 @@
    "category": "",
    "posted": "2026-12-03",
    "deadline": "2026-12-16",
-   "status": "D-12",
+   "status": "D-11",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -693,7 +709,7 @@
    "category": "",
    "posted": "2026-12-03",
    "deadline": "2026-12-13",
-   "status": "D-9",
+   "status": "D-8",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1052,7 +1068,7 @@
    "category": "",
    "posted": "2026-12-02",
    "deadline": "2026-12-07",
-   "status": "D-3",
+   "status": "D-2",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1476,7 +1492,7 @@
    "category": "",
    "posted": "2026-12-01",
    "deadline": "2026-12-10",
-   "status": "D-6",
+   "status": "D-5",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1706,7 +1722,7 @@
    "category": "",
    "posted": "2026-11-30",
    "deadline": "2026-12-10",
-   "status": "D-6",
+   "status": "D-5",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1803,7 +1819,7 @@
    "category": "",
    "posted": "2026-11-30",
    "deadline": "2026-12-07",
-   "status": "D-3",
+   "status": "D-2",
    "employment": "기타",
    "is_target": false
   },
@@ -2018,6 +2034,22 @@
    "is_target": true
   },
   {
+   "id": "unist:312104",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312104&article.offset=0&articleLimit=10",
+   "title": "2026년 울산과학기술원 제4차 직원 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-11-30",
+   "deadline": "",
+   "status": "",
+   "employment": "정규직",
+   "is_target": false
+  },
+  {
    "id": "use2249:20261130092634139",
    "source": "울산교육청 일반채용",
    "source_kind": "교육청·학교",
@@ -2045,7 +2077,7 @@
    "category": "비정규직",
    "posted": "2026-11-27",
    "deadline": "2026-12-04",
-   "status": "진행중",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -2061,7 +2093,7 @@
    "category": "비정규직",
    "posted": "2026-11-27",
    "deadline": "2026-12-04",
-   "status": "진행중",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -2223,7 +2255,7 @@
    "category": "",
    "posted": "2026-11-27",
    "deadline": "2026-12-07",
-   "status": "D-3",
+   "status": "D-2",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -2240,7 +2272,7 @@
    "category": "",
    "posted": "2026-11-27",
    "deadline": "2026-12-07",
-   "status": "D-3",
+   "status": "D-2",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -3170,7 +3202,7 @@
    "category": "",
    "posted": "2026-11-24",
    "deadline": "2026-12-04",
-   "status": "D-DAY",
+   "status": "마감",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -3235,7 +3267,7 @@
    "category": "",
    "posted": "2026-11-24",
    "deadline": "2026-12-06",
-   "status": "D-2",
+   "status": "D-1",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -4020,7 +4052,7 @@
    "category": "청년인턴(체험형)",
    "posted": "2026-11-20",
    "deadline": "2026-12-04",
-   "status": "진행중",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -4052,7 +4084,7 @@
    "category": "비정규직",
    "posted": "2026-11-20",
    "deadline": "2026-12-04",
-   "status": "진행중",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -4309,7 +4341,7 @@
    "category": "청년인턴(체험형)",
    "posted": "2026-11-19",
    "deadline": "2026-12-04",
-   "status": "진행중",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -4586,6 +4618,22 @@
    "is_target": true
   },
   {
+   "id": "unist:311745",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311745&article.offset=0&articleLimit=10",
+   "title": "[2027년 2차] 공과대학 연구원 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-11-18",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
    "id": "use2249:20261118090332141",
    "source": "울산교육청 일반채용",
    "source_kind": "교육청·학교",
@@ -4605,7 +4653,7 @@
    "id": "junggu:727881",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
-   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=1&dataSid=727881",
+   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=3&dataSid=727881",
    "title": "2027년 상반기 울산 중구 관광안내소(울산큰애기집, 이팔청춘사..",
    "org": "울산 중구 문화관광과",
    "org_type": "지자체",
@@ -4840,6 +4888,22 @@
    "deadline": "",
    "status": "",
    "employment": "기타",
+   "is_target": false
+  },
+  {
+   "id": "unist:311700",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311700&article.offset=0&articleLimit=10",
+   "title": "UNIST Pioneers 교육혁신팀 연구원 채용 공고(2026년 4차)",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-11-17",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
    "is_target": false
   },
   {
@@ -5389,6 +5453,22 @@
    "is_target": true
   },
   {
+   "id": "unist:311679",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311679&article.offset=0&articleLimit=10",
+   "title": "2026-12차 자연과학대학 연구원 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-11-16",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
    "id": "useonline:2824",
    "source": "울산교육청 온라인채용",
    "source_kind": "교육청·학교",
@@ -5515,6 +5595,22 @@
    "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
+  },
+  {
+   "id": "unist:311661",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311661&article.offset=10&articleLimit=10",
+   "title": "[2026년 12차] AI융합대학 연구원 신규 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-11-13",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
   },
   {
    "id": "junggu:727753",
@@ -5871,6 +5967,22 @@
    "is_target": true
   },
   {
+   "id": "unist:311640",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311640&article.offset=10&articleLimit=10",
+   "title": "UNIST 학부대학 교학팀 행정 연구원(계약직) 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-11-12",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
    "id": "use2249:20261112110208674",
    "source": "울산교육청 일반채용",
    "source_kind": "교육청·학교",
@@ -6099,7 +6211,7 @@
    "id": "junggu:727692",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
-   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=3&dataSid=727692",
+   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=4&dataSid=727692",
    "title": "2027년 상반기 울산종갓집도서관 기간제 근로자 공개채용 공고",
    "org": "울산 중구 구립도서관",
    "org_type": "지자체",
@@ -6605,7 +6717,7 @@
    "category": "",
    "posted": "2026-11-09",
    "deadline": "2026-12-10",
-   "status": "D-6",
+   "status": "D-5",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -8087,6 +8199,22 @@
    "is_target": true
   },
   {
+   "id": "unist:311476",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311476&article.offset=20&articleLimit=10",
+   "title": "UNIST 자연과학대학 화학과행정실 행정인력(계약직) 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-11-02",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
    "id": "ulsan:2026-2038",
    "source": "울산광역시 고시공고",
    "source_kind": "광역자치단체",
@@ -9223,6 +9351,22 @@
    "is_target": false
   },
   {
+   "id": "unist:311155",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311155&article.offset=20&articleLimit=10",
+   "title": "[2027년 1차] 공과대학 연구원 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-10-22",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
    "id": "alio:306272",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -9799,6 +9943,38 @@
    "is_target": false
   },
   {
+   "id": "unist:311093",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311093&article.offset=30&articleLimit=10",
+   "title": "2026년 행정처 인사팀 연구원(계약직) 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-10-19",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
+   "id": "unist:311087",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311087&article.offset=30&articleLimit=10",
+   "title": "2026-11차 자연과학대학 연구원 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-10-19",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
    "id": "use2249:20261016074919835",
    "source": "울산교육청 일반채용",
    "source_kind": "교육청·학교",
@@ -10325,6 +10501,38 @@
    "status": "",
    "employment": "기간제·계약직",
    "is_target": true
+  },
+  {
+   "id": "unist:310187",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=310187&article.offset=30&articleLimit=10",
+   "title": "[2026년 11차] AI융합대학 연구원 신규 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-10-14",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
+   "id": "unist:310193",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=310193&article.offset=30&articleLimit=10",
+   "title": "UNIST 창업육성팀 연구원 채용공고(26년 5차)",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-10-14",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
   },
   {
    "id": "use2249:20261014100801179",
@@ -11543,6 +11751,22 @@
    "is_target": true
   },
   {
+   "id": "unist:307935",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=307935&article.offset=40&articleLimit=10",
+   "title": "대외협력처 국제협력팀 육아휴직 대체 인력(계약직) 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-10-06",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
    "id": "use2249:20261006135125953",
    "source": "울산교육청 일반채용",
    "source_kind": "교육청·학교",
@@ -11637,22 +11861,6 @@
    "status": "",
    "employment": "공무원(임기제·개방형)",
    "is_target": false
-  },
-  {
-   "id": "ulsan:2026-1889",
-   "source": "울산광역시 고시공고",
-   "source_kind": "광역자치단체",
-   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47340.ulsan?mId=001004002000000000&gosiGbn=A",
-   "title": "2026년 국가결핵관리사업 기간제근로자 채용 공고",
-   "org": "울산광역시 복지보건국 식품감염병안전과",
-   "org_type": "지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-10-06",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
   }
  ]
 }
