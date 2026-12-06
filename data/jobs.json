@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06 14:08",
+ "generated_at": "2026-12-07 00:02",
  "days": 60,
  "cutoff": "2026-10-07",
- "count": 716,
+ "count": 709,
  "sources": [
   {
    "source": "잡알리오",
@@ -54,17 +54,17 @@
   },
   {
    "source": "울산 남구",
-   "fetched": 10,
-   "kept": 10,
+   "fetched": 0,
+   "kept": 0,
    "dropped_result_notice": 0,
-   "note": "새올 채용공고(링크는 게시판)",
-   "error": ""
+   "note": "",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='eminwon.ulsannamgu.go.kr', port=443): Read timed out. (read timeout=30)"
   },
   {
    "source": "울산 동구",
    "fetched": 10,
-   "kept": 9,
-   "dropped_result_notice": 1,
+   "kept": 8,
+   "dropped_result_notice": 2,
    "note": "새올 채용공고(링크는 게시판)",
    "error": ""
   },
@@ -95,7 +95,7 @@
   {
    "source": "울산교육청 일반채용",
    "fetched": 310,
-   "kept": 300,
+   "kept": 301,
    "dropped_result_notice": 0,
    "note": "",
    "error": ""
@@ -110,11 +110,11 @@
   },
   {
    "source": "춘해보건대학교",
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 16,
+   "kept": 16,
    "dropped_result_notice": 0,
-   "note": "",
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.ch.ac.kr', port=443): Read timed out. (read timeout=30)"
+   "note": "공지사항 중 채용글",
+   "error": ""
   },
   {
    "source": "울산과학대학교",
@@ -135,7 +135,7 @@
   {
    "source": "UNIST",
    "fetched": 72,
-   "kept": 13,
+   "kept": 14,
    "dropped_result_notice": 31,
    "note": "채용공고",
    "error": ""
@@ -155,8 +155,24 @@
    "category": "",
    "posted": "2026-12-07",
    "deadline": "2026-12-21",
-   "status": "D-15",
+   "status": "D-14",
    "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
+   "id": "use2249:20261206151253883",
+   "source": "울산교육청 일반채용",
+   "source_kind": "교육청·학교",
+   "url": "https://use.go.kr/job/user/bbs/BD_selectBbs.do?q_bbsSn=2249&q_bbsDocNo=20261206151253883",
+   "title": "큰나무놀이터 교육공무직(체험활동지원실무사) 대체인력 채용 공고",
+   "org": "울산큰나무놀이터",
+   "org_type": "교육청·학교",
+   "location": "울산",
+   "category": "기타",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-15",
+   "status": "",
+   "employment": "공무직",
    "is_target": true
   },
   {
@@ -316,7 +332,7 @@
    "category": "",
    "posted": "2026-12-04",
    "deadline": "2026-12-17",
-   "status": "D-11",
+   "status": "D-10",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -565,40 +581,6 @@
    "is_target": true
   },
   {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55304",
-   "source": "울산 남구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
-   "link_is_board": true,
-   "title": "2027년 구립도서관 운영 기간제근로자 채용",
-   "org": "울산 남구 문화예술과",
-   "org_type": "지자체",
-   "location": "울산 남구",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55287",
-   "source": "울산 남구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
-   "link_is_board": true,
-   "title": "2027년 건설과 기간제 근로자 채용공고",
-   "org": "울산 남구 건설과",
-   "org_type": "지자체",
-   "location": "울산 남구",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
    "id": "junggu:728487",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
@@ -707,26 +689,9 @@
    "category": "",
    "posted": "2026-12-03",
    "deadline": "2026-12-16",
-   "status": "D-10",
+   "status": "D-9",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55281",
-   "source": "울산 남구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
-   "link_is_board": true,
-   "title": "울산광역시 남구 지방임기제공무원 임용시험 시행계획 재공고(2027년 1분...",
-   "org": "울산 남구 총무과",
-   "org_type": "지자체",
-   "location": "울산 남구",
-   "category": "",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
   },
   {
    "id": "uou:아산스포츠센터 계약직(직원 및 강사) 채용 공고|2026-12-03",
@@ -741,7 +706,7 @@
    "category": "",
    "posted": "2026-12-03",
    "deadline": "2026-12-13",
-   "status": "D-7",
+   "status": "D-6",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -779,23 +744,6 @@
    "is_target": true
   },
   {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55276",
-   "source": "울산 남구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
-   "link_is_board": true,
-   "title": "2027년 행복안전체험관 자원봉사자 모집 공고",
-   "org": "울산 남구 안전예방과",
-   "org_type": "지자체",
-   "location": "울산 남구",
-   "category": "",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
-  },
-  {
    "id": "ulju:68741",
    "source": "울주군 채용공고",
    "source_kind": "기초자치단체",
@@ -805,40 +753,6 @@
    "org_type": "지자체",
    "location": "울산 울주군",
    "category": "울산광역시 울주군 보건소 보건과 공고 제2026-17호",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "eminwon:eminwon.donggu.ulsan.kr:28796",
-   "source": "울산 동구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.donggu.ulsan.kr/donggu/contents/contents.do?mId=4040201",
-   "link_is_board": true,
-   "title": "2027년 찾아가는 도시농업교실 기간제근로자 채용계획 재공고",
-   "org": "울산 동구 해양수산과",
-   "org_type": "지자체",
-   "location": "울산 동구",
-   "category": "",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55297",
-   "source": "울산 남구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
-   "link_is_board": true,
-   "title": "2027년 일자리종합센터·청년일자리카페 기간제 근로자 채용 공고",
-   "org": "울산 남구 일자리청년과",
-   "org_type": "지자체",
-   "location": "울산 남구",
-   "category": "",
    "posted": "2026-12-03",
    "deadline": "",
    "status": "",
@@ -955,6 +869,22 @@
    "category": "기타",
    "posted": "2026-12-03",
    "deadline": "2026-12-04",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
+   "id": "unist:312224",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312224&article.offset=0&articleLimit=10",
+   "title": "2026년 행정처 인사팀 연구원(계약직) 채용 재공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": "",
    "status": "",
    "employment": "기간제·계약직",
    "is_target": true
@@ -1100,7 +1030,7 @@
    "category": "",
    "posted": "2026-12-02",
    "deadline": "2026-12-07",
-   "status": "D-1",
+   "status": "D-DAY",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1186,6 +1116,22 @@
    "is_target": true
   },
   {
+   "id": "chunhae:5928",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5928&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQwOTImbGV0dGVyX25vPTU5NDYmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[교무처] 2027-1학기 재입학생 및 전과생 모집 공고(~12/18,금)",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-18",
+   "status": "",
+   "employment": "기타",
+   "is_target": false
+  },
+  {
    "id": "use2249:20261202141202033",
    "source": "울산교육청 일반채용",
    "source_kind": "교육청·학교",
@@ -1251,22 +1197,6 @@
    "is_target": true
   },
   {
-   "id": "ulju:68707",
-   "source": "울주군 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=68707&mId=0403030100",
-   "title": "2027년 삼동면 주민자치센터 프로그램 강사 모집 공고",
-   "org": "울주군 삼동면",
-   "org_type": "지자체",
-   "location": "울산 울주군",
-   "category": "울산광역시 울주군 삼동면 공고 제2026-36호",
-   "posted": "2026-12-02",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
    "id": "use2249:20261202143153669",
    "source": "울산교육청 일반채용",
    "source_kind": "교육청·학교",
@@ -1281,6 +1211,22 @@
    "status": "",
    "employment": "교원·강사·연구직",
    "is_target": false
+  },
+  {
+   "id": "ulju:68706",
+   "source": "울주군 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=68706&mId=0403030100",
+   "title": "2027년 느티나무 작은도서관 기간제근로자 채용 공고",
+   "org": "울주군 삼동면",
+   "org_type": "지자체",
+   "location": "울산 울주군",
+   "category": "울산광역시 울주군 삼동면 공고 제2026-35호",
+   "posted": "2026-12-02",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
   },
   {
    "id": "junggu:728428",
@@ -1331,23 +1277,6 @@
    "status": "",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55275",
-   "source": "울산 남구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
-   "link_is_board": true,
-   "title": "2027년 남구청 민원안내 자원봉사 도우미 모집",
-   "org": "울산 남구 민원여권과",
-   "org_type": "지자체",
-   "location": "울산 남구",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
   },
   {
    "id": "ulsan:2026-2343",
@@ -1478,40 +1407,6 @@
    "is_target": true
   },
   {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55156",
-   "source": "울산 남구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
-   "link_is_board": true,
-   "title": "신정2동 주민자치센터 자원봉사자 모집",
-   "org": "울산 남구 신정2동",
-   "org_type": "지자체",
-   "location": "울산 남구",
-   "category": "",
-   "posted": "2026-12-01",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
-  },
-  {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55244",
-   "source": "울산 남구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
-   "link_is_board": true,
-   "title": "민생경제119 기동팀 기간제근로자 채용 공고",
-   "org": "울산 남구 민생경제과",
-   "org_type": "지자체",
-   "location": "울산 남구",
-   "category": "",
-   "posted": "2026-12-01",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
    "id": "uou:디자인융합학부(시각디자인학트랙) 교학조교(행정)|2026-12-01",
    "source": "울산대학교",
    "source_kind": "대학 자체 채용",
@@ -1524,7 +1419,7 @@
    "category": "",
    "posted": "2026-12-01",
    "deadline": "2026-12-10",
-   "status": "D-4",
+   "status": "D-3",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1594,6 +1489,22 @@
    "is_target": false
   },
   {
+   "id": "chunhae:5945",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5945&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQwODUmbGV0dGVyX25vPTU5NDYmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[기획처] 조교 채용 공고(글로벌비즈니스과)(~12/7)",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-07",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
    "id": "eminwon:eminwon.donggu.ulsan.kr:28779",
    "source": "울산 동구 채용공고",
    "source_kind": "기초자치단체",
@@ -1608,23 +1519,6 @@
    "deadline": "",
    "status": "",
    "employment": "공무직",
-   "is_target": true
-  },
-  {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55242",
-   "source": "울산 남구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
-   "link_is_board": true,
-   "title": "2027년도 대체인력뱅크 인력풀 선발 공고",
-   "org": "울산 남구 총무과",
-   "org_type": "지자체",
-   "location": "울산 남구",
-   "category": "",
-   "posted": "2026-12-01",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
    "is_target": true
   },
   {
@@ -1738,7 +1632,7 @@
    "category": "",
    "posted": "2026-11-30",
    "deadline": "2026-12-10",
-   "status": "D-4",
+   "status": "D-3",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1835,7 +1729,7 @@
    "category": "",
    "posted": "2026-11-30",
    "deadline": "2026-12-07",
-   "status": "D-1",
+   "status": "D-DAY",
    "employment": "기타",
    "is_target": false
   },
@@ -1951,23 +1845,6 @@
    "status": "",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55238",
-   "source": "울산 남구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
-   "link_is_board": true,
-   "title": "2027년 노인일자리 및 사회활동지원사업 참여자 모집 공고",
-   "org": "울산 남구 노인장애인과",
-   "org_type": "지자체",
-   "location": "울산 남구",
-   "category": "",
-   "posted": "2026-11-30",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
   },
   {
    "id": "use1918:20261130095748835",
@@ -2271,7 +2148,7 @@
    "category": "",
    "posted": "2026-11-27",
    "deadline": "2026-12-07",
-   "status": "D-1",
+   "status": "D-DAY",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -2288,7 +2165,7 @@
    "category": "",
    "posted": "2026-11-27",
    "deadline": "2026-12-07",
-   "status": "D-1",
+   "status": "D-DAY",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -3283,7 +3160,7 @@
    "category": "",
    "posted": "2026-11-24",
    "deadline": "2026-12-06",
-   "status": "D-DAY",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -5472,7 +5349,7 @@
    "id": "unist:311679",
    "source": "UNIST",
    "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311679&article.offset=0&articleLimit=10",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311679&article.offset=10&articleLimit=10",
    "title": "2026-12차 자연과학대학 연구원 채용 공고",
    "org": "울산과학기술원(UNIST)",
    "org_type": "대학·연구기관",
@@ -6733,7 +6610,7 @@
    "category": "",
    "posted": "2026-11-09",
    "deadline": "2026-12-10",
-   "status": "D-4",
+   "status": "D-3",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -9370,7 +9247,7 @@
    "id": "unist:311155",
    "source": "UNIST",
    "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311155&article.offset=20&articleLimit=10",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311155&article.offset=30&articleLimit=10",
    "title": "[2027년 1차] 공과대학 연구원 채용 공고",
    "org": "울산과학기술원(UNIST)",
    "org_type": "대학·연구기관",
