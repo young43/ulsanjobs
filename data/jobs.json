@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06 08:44",
+ "generated_at": "2026-12-06 14:08",
  "days": 60,
  "cutoff": "2026-10-07",
- "count": 718,
+ "count": 716,
  "sources": [
   {
    "source": "잡알리오",
@@ -110,11 +110,11 @@
   },
   {
    "source": "춘해보건대학교",
-   "fetched": 16,
-   "kept": 16,
+   "fetched": 0,
+   "kept": 0,
    "dropped_result_notice": 0,
-   "note": "공지사항 중 채용글",
-   "error": ""
+   "note": "",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.ch.ac.kr', port=443): Read timed out. (read timeout=30)"
   },
   {
    "source": "울산과학대학교",
@@ -1186,22 +1186,6 @@
    "is_target": true
   },
   {
-   "id": "chunhae:5927",
-   "source": "춘해보건대학교",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5927&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQwOTImbGV0dGVyX25vPTU5NDYmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
-   "title": "[교무처] 2027-1학기 재입학생 및 전과생 모집 공고(~12/18,금)",
-   "org": "춘해보건대학교",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-18",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
-  },
-  {
    "id": "use2249:20261202141202033",
    "source": "울산교육청 일반채용",
    "source_kind": "교육청·학교",
@@ -1607,22 +1591,6 @@
    "deadline": "2026-12-01",
    "status": "",
    "employment": "기타",
-   "is_target": false
-  },
-  {
-   "id": "chunhae:5945",
-   "source": "춘해보건대학교",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5945&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQwODUmbGV0dGVyX25vPTU5NDYmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
-   "title": "[기획처] 조교 채용 공고(글로벌비즈니스과)(~12/7)",
-   "org": "춘해보건대학교",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "status": "",
-   "employment": "교원·강사·연구직",
    "is_target": false
   },
   {
