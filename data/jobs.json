@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17 02:47",
+ "generated_at": "2026-12-17 08:44",
  "days": 60,
  "cutoff": "2026-10-18",
- "count": 744,
+ "count": 739,
  "sources": [
   {
    "source": "잡알리오",
@@ -38,9 +38,9 @@
   },
   {
    "source": "울산광역시",
-   "fetched": 124,
-   "kept": 87,
-   "dropped_result_notice": 37,
+   "fetched": 122,
+   "kept": 86,
+   "dropped_result_notice": 36,
    "note": "고시공고",
    "error": ""
   },
@@ -110,11 +110,11 @@
   },
   {
    "source": "춘해보건대학교",
-   "fetched": 32,
-   "kept": 32,
+   "fetched": 0,
+   "kept": 0,
    "dropped_result_notice": 0,
-   "note": "공지사항 중 채용글",
-   "error": ""
+   "note": "",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.ch.ac.kr', port=443): Read timed out. (read timeout=30)"
   },
   {
    "source": "울산과학대학교",
@@ -321,38 +321,6 @@
    "deadline": "",
    "status": "",
    "employment": "기타",
-   "is_target": false
-  },
-  {
-   "id": "chunhae:5964",
-   "source": "춘해보건대학교",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5964&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNTgmbGV0dGVyX25vPTU5NjUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
-   "title": "[기획처] 조교 채용 공고(치위생과)(~12/22)",
-   "org": "춘해보건대학교",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-16",
-   "deadline": "2026-12-22",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
-   "id": "chunhae:5965",
-   "source": "춘해보건대학교",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5965&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNjEmbGV0dGVyX25vPTU5NjUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
-   "title": "[교무처] 2027학년도 1학기 교수 채용 공고(~12.29(화)까지)",
-   "org": "춘해보건대학교",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-16",
-   "deadline": "2026-12-29",
-   "status": "",
-   "employment": "교원·강사·연구직",
    "is_target": false
   },
   {
@@ -1635,22 +1603,6 @@
    "is_target": true
   },
   {
-   "id": "chunhae:5961",
-   "source": "춘해보건대학교",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5961&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNDImbGV0dGVyX25vPTU5NjUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
-   "title": "[기획처] 조교 채용 공고(기획처)(~12/17)",
-   "org": "춘해보건대학교",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-17",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
    "id": "use2249:20261211130614464",
    "source": "울산교육청 일반채용",
    "source_kind": "교육청·학교",
@@ -2893,22 +2845,6 @@
    "status": "진행중",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "chunhae:5953",
-   "source": "춘해보건대학교",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5953&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxMDImbGV0dGVyX25vPTU5NjUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
-   "title": "[보건실] 식품의약품안전처, 제14기 의약품안전지킴이 모집 홍보입니다.",
-   "org": "춘해보건대학교",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
   },
   {
    "id": "alio:307870",
@@ -11054,22 +10990,6 @@
    "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "ulsan:2026-2019",
-   "source": "울산광역시 고시공고",
-   "source_kind": "광역자치단체",
-   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47497.ulsan?mId=001004002000000000&gosiGbn=A",
-   "title": "울산광역정신건강복지센터 운영 수탁기관 모집 재공고",
-   "org": "울산광역시 복지보건국 보건의료정책과",
-   "org_type": "지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-10-28",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
   },
   {
    "id": "alio:306444",
