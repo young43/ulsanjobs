@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17 20:26",
+ "generated_at": "2026-12-18 02:33",
  "days": 60,
- "cutoff": "2026-10-18",
+ "cutoff": "2026-10-19",
  "count": 760,
  "sources": [
   {
@@ -63,16 +63,16 @@
   {
    "source": "울산 동구",
    "fetched": 10,
-   "kept": 3,
-   "dropped_result_notice": 7,
+   "kept": 4,
+   "dropped_result_notice": 6,
    "note": "새올 채용공고(링크는 게시판)",
    "error": ""
   },
   {
    "source": "울산 북구",
    "fetched": 10,
-   "kept": 9,
-   "dropped_result_notice": 1,
+   "kept": 8,
+   "dropped_result_notice": 2,
    "note": "새올 채용공고(링크는 게시판)",
    "error": ""
   },
@@ -155,8 +155,42 @@
    "category": "",
    "posted": "2027-02-01",
    "deadline": "2026-12-22",
-   "status": "D-5",
+   "status": "D-4",
    "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
+   "id": "eminwon:eminwon.donggu.ulsan.kr:28913",
+   "source": "울산 동구 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.donggu.ulsan.kr/donggu/contents/contents.do?mId=4040201",
+   "link_is_board": true,
+   "title": "동구 도시재생거점시설 운영 기간제근로자 채용 공고",
+   "org": "울산 동구 도시과",
+   "org_type": "지자체",
+   "location": "울산 동구",
+   "category": "",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
+   "id": "eminwon:eminwon.ulsannamgu.go.kr:55561",
+   "source": "울산 남구 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
+   "link_is_board": true,
+   "title": "2027년 겨울방학 대학생 아르바이트 선발자 공고",
+   "org": "울산 남구 일자리청년과",
+   "org_type": "지자체",
+   "location": "울산 남구",
+   "category": "",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "status": "",
+   "employment": "기타",
    "is_target": false
   },
   {
@@ -172,7 +206,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2026-12-22",
-   "status": "D-5",
+   "status": "D-4",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -189,7 +223,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2026-12-22",
-   "status": "D-5",
+   "status": "D-4",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -206,7 +240,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2026-12-22",
-   "status": "D-5",
+   "status": "D-4",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -223,7 +257,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2026-12-22",
-   "status": "D-5",
+   "status": "D-4",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -256,7 +290,7 @@
    "category": "",
    "posted": "2026-12-17",
    "deadline": "2026-12-27",
-   "status": "D-10",
+   "status": "D-9",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -353,7 +387,7 @@
    "category": "",
    "posted": "2026-12-17",
    "deadline": "2026-12-28",
-   "status": "D-11",
+   "status": "D-10",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -628,7 +662,7 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2026-12-25",
-   "status": "D-8",
+   "status": "D-7",
    "employment": "기타",
    "is_target": false
   },
@@ -645,7 +679,7 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2026-12-31",
-   "status": "D-14",
+   "status": "D-13",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -710,7 +744,7 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2027-01-04",
-   "status": "D-18",
+   "status": "D-17",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1102,7 +1136,7 @@
    "category": "",
    "posted": "2026-12-15",
    "deadline": "2026-12-22",
-   "status": "D-5",
+   "status": "D-4",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1409,7 +1443,7 @@
    "category": "",
    "posted": "2026-12-14",
    "deadline": "2026-12-24",
-   "status": "D-7",
+   "status": "D-6",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1459,40 +1493,6 @@
    "deadline": "2026-12-29",
    "status": "진행중",
    "employment": "무기계약직",
-   "is_target": true
-  },
-  {
-   "id": "eminwon:eminwon.bukgu.ulsan.kr:45755",
-   "source": "울산 북구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.bukgu.ulsan.kr/lay1/S1T92C460/contents.do",
-   "link_is_board": true,
-   "title": "농소1동 주민자치센터 2027년 강사공개채용 결과 공고",
-   "org": "울산 북구 농소1동",
-   "org_type": "지자체",
-   "location": "울산 북구",
-   "category": "",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
-   "id": "eminwon:eminwon.donggu.ulsan.kr:28877",
-   "source": "울산 동구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.donggu.ulsan.kr/donggu/contents/contents.do?mId=4040201",
-   "link_is_board": true,
-   "title": "공영주차장 관리 기간제근로자 채용 공고",
-   "org": "울산 동구 교통행정과",
-   "org_type": "지자체",
-   "location": "울산 동구",
-   "category": "",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
    "is_target": true
   },
   {
@@ -1990,7 +1990,7 @@
    "category": "",
    "posted": "2026-12-11",
    "deadline": "2027-01-11",
-   "status": "D-25",
+   "status": "D-24",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -2683,7 +2683,7 @@
    "category": "",
    "posted": "2026-12-09",
    "deadline": "2026-12-20",
-   "status": "D-3",
+   "status": "D-2",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -2801,21 +2801,21 @@
    "is_target": false
   },
   {
-   "id": "eminwon:eminwon.ulsannamgu.go.kr:55357",
-   "source": "울산 남구 채용공고",
+   "id": "eminwon:eminwon.donggu.ulsan.kr:28832",
+   "source": "울산 동구 채용공고",
    "source_kind": "기초자치단체",
-   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
+   "url": "https://www.donggu.ulsan.kr/donggu/contents/contents.do?mId=4040201",
    "link_is_board": true,
-   "title": "2027년 치매정책사업 대체인력(기간제근로자) 채용 공고",
-   "org": "울산 남구 건강행복과",
+   "title": "2027년 동구평생학습관 상반기 프로그램 강사모집",
+   "org": "울산 동구 교육정책과",
    "org_type": "지자체",
-   "location": "울산 남구",
+   "location": "울산 동구",
    "category": "",
    "posted": "2026-12-09",
    "deadline": "",
    "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
+   "employment": "교원·강사·연구직",
+   "is_target": false
   },
   {
    "id": "use2249:20261209133536520",
@@ -2878,7 +2878,7 @@
    "category": "",
    "posted": "2026-12-08",
    "deadline": "2026-12-17",
-   "status": "D-DAY",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -2943,7 +2943,7 @@
    "category": "",
    "posted": "2026-12-08",
    "deadline": "2026-12-20",
-   "status": "D-3",
+   "status": "D-2",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -3152,7 +3152,7 @@
    "category": "",
    "posted": "2026-12-07",
    "deadline": "2026-12-21",
-   "status": "D-4",
+   "status": "D-3",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -3237,10 +3237,10 @@
    "is_target": true
   },
   {
-   "id": "chunhae:5954",
+   "id": "chunhae:5955",
    "source": "춘해보건대학교",
    "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5954&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxMDImbGV0dGVyX25vPTU5NjUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5955&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxMDImbGV0dGVyX25vPTU5NjUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
    "title": "[보건실] 식품의약품안전처, 제14기 의약품안전지킴이 모집 홍보입니다.",
    "org": "춘해보건대학교",
    "org_type": "대학·연구기관",
@@ -3777,7 +3777,7 @@
    "category": "비정규직",
    "posted": "2026-12-03",
    "deadline": "2026-12-17",
-   "status": "진행중",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
