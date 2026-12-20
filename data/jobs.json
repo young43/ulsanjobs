@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20 16:30",
+ "generated_at": "2026-12-20 23:02",
  "days": 60,
  "cutoff": "2026-10-21",
- "count": 784,
+ "count": 785,
  "sources": [
   {
    "source": "잡알리오",
@@ -135,7 +135,7 @@
   {
    "source": "UNIST",
    "fetched": 72,
-   "kept": 14,
+   "kept": 15,
    "dropped_result_notice": 29,
    "note": "채용공고",
    "error": ""
@@ -174,6 +174,22 @@
    "status": "",
    "employment": "공무직",
    "is_target": true
+  },
+  {
+   "id": "unist:312567",
+   "source": "UNIST",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312567&article.offset=0&articleLimit=10",
+   "title": "[2027년 1차] AI융합대학 연구원 신규 채용 공고",
+   "org": "울산과학기술원(UNIST)",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-20",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
   },
   {
    "id": "use2249:20261219144243166",
