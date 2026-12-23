@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-23 17:10",
+ "generated_at": "2026-12-24 01:14",
  "days": 60,
- "cutoff": "2026-10-24",
- "count": 324,
+ "cutoff": "2026-10-25",
+ "count": 328,
  "sources": [
   {
    "source": "잡알리오",
-   "fetched": 84,
-   "kept": 84,
+   "fetched": 85,
+   "kept": 85,
    "dropped_result_notice": 0,
    "note": "중앙 공공기관",
    "error": ""
   },
   {
    "source": "나라일터",
-   "fetched": 78,
+   "fetched": 64,
    "kept": 39,
    "dropped_result_notice": 11,
    "note": "국가·지자체·공공기관",
@@ -79,8 +79,8 @@
   {
    "source": "울주군",
    "fetched": 10,
-   "kept": 6,
-   "dropped_result_notice": 4,
+   "kept": 7,
+   "dropped_result_notice": 3,
    "note": "채용공고",
    "error": ""
   },
@@ -110,8 +110,8 @@
   },
   {
    "source": "춘해보건대학교",
-   "fetched": 24,
-   "kept": 24,
+   "fetched": 40,
+   "kept": 40,
    "dropped_result_notice": 0,
    "note": "공지사항 중 채용글",
    "error": ""
@@ -160,6 +160,38 @@
    "is_target": false
   },
   {
+   "id": "ulju:69148",
+   "source": "울주군 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=69148&mId=0403030100",
+   "title": "삼남읍 주민자치센터 체력단련실 자원봉사자 모집 공고",
+   "org": "울주군 삼남읍",
+   "org_type": "지자체",
+   "location": "울산 울주군",
+   "category": "울산광역시 울주군 삼남읍 공고 제2026-88호",
+   "posted": "2026-12-24",
+   "deadline": "",
+   "status": "",
+   "employment": "기타",
+   "is_target": false
+  },
+  {
+   "id": "ulju:69135",
+   "source": "울주군 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=69135&mId=0403030100",
+   "title": "2027년 상반기 등기변동업무 보조 기간제근로자 채용 공고",
+   "org": "울주군 민원지적과",
+   "org_type": "지자체",
+   "location": "울산 울주군",
+   "category": "울산광역시 울주군 공고 제2026-3424호",
+   "posted": "2026-12-24",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
    "id": "alio:308294",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -188,7 +220,7 @@
    "category": "",
    "posted": "2026-12-23",
    "deadline": "2027-01-05",
-   "status": "D-13",
+   "status": "D-12",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -322,6 +354,22 @@
    "status": "",
    "employment": "기타",
    "is_target": false
+  },
+  {
+   "id": "alio:308341",
+   "source": "잡알리오",
+   "source_kind": "중앙 공공기관",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308341",
+   "title": "2027년 상반기 기간제계약직 채용 공고",
+   "org": "울산항만공사",
+   "org_type": "공공기관",
+   "location": "울산",
+   "category": "비정규직",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-06",
+   "status": "진행중",
+   "employment": "기간제·계약직",
+   "is_target": true
   },
   {
    "id": "ulju:69093",
@@ -500,22 +548,6 @@
    "is_target": true
   },
   {
-   "id": "ulju:69116",
-   "source": "울주군 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=69116&mId=0403030100",
-   "title": "2027년 삼남읍 주민자치센터 프로그램 운영 강사 추가 모집 공고",
-   "org": "울주군 삼남읍",
-   "org_type": "지자체",
-   "location": "울산 울주군",
-   "category": "울산광역시 울주군 삼남읍 공고 제2026-87호",
-   "posted": "2026-12-22",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
    "id": "eminwon:eminwon.bukgu.ulsan.kr:45840",
    "source": "울산 북구 채용공고",
    "source_kind": "기초자치단체",
@@ -661,7 +693,7 @@
    "category": "",
    "posted": "2026-12-21",
    "deadline": "2027-01-07",
-   "status": "D-15",
+   "status": "D-14",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -775,7 +807,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2027-01-08",
-   "status": "D-16",
+   "status": "D-15",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -809,7 +841,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2026-12-31",
-   "status": "D-8",
+   "status": "D-7",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -826,7 +858,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2026-12-24",
-   "status": "D-1",
+   "status": "D-DAY",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1007,7 +1039,7 @@
    "category": "",
    "posted": "2026-12-17",
    "deadline": "2026-12-27",
-   "status": "D-4",
+   "status": "D-3",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1024,25 +1056,9 @@
    "category": "",
    "posted": "2026-12-17",
    "deadline": "2026-12-28",
-   "status": "D-5",
+   "status": "D-4",
    "employment": "교원·강사·연구직",
    "is_target": false
-  },
-  {
-   "id": "ulju:69028",
-   "source": "울주군 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=69028&mId=0403030100",
-   "title": "2027년 통합건강증진사업(심뇌) 기간제 근로자 채용 공고(2차)",
-   "org": "울주군 보건과",
-   "org_type": "지자체",
-   "location": "울산 울주군",
-   "category": "울산광역시 울주군 보건소 보건과 공고 제2026-19호",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
   },
   {
    "id": "alio:308092",
@@ -1106,7 +1122,7 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2026-12-25",
-   "status": "D-2",
+   "status": "D-1",
    "employment": "기타",
    "is_target": false
   },
@@ -1123,7 +1139,7 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2026-12-31",
-   "status": "D-8",
+   "status": "D-7",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1156,7 +1172,23 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2027-01-04",
-   "status": "D-12",
+   "status": "D-11",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
+   "id": "chunhae:5950",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5950&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNTgmbGV0dGVyX25vPTU5Njcmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[기획처] 조교 채용 공고(치위생과)(~12/22)",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-22",
+   "status": "",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1322,6 +1354,22 @@
    "is_target": false
   },
   {
+   "id": "ulju:68952",
+   "source": "울주군 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=68952&mId=0403030100",
+   "title": "울산광역시 울주군 지방임기제공무원 임용시험 시행계획 공고(울산옹기박물관 학예업무)",
+   "org": "울주군 총무과",
+   "org_type": "지자체",
+   "location": "울산 울주군",
+   "category": "울산광역시 울주군 공고 제2026-3291호",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "status": "",
+   "employment": "공무원(임기제·개방형)",
+   "is_target": false
+  },
+  {
    "id": "alio:308073",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -1350,7 +1398,7 @@
    "category": "",
    "posted": "2026-12-14",
    "deadline": "2026-12-24",
-   "status": "D-1",
+   "status": "D-DAY",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1559,7 +1607,7 @@
    "category": "",
    "posted": "2026-12-11",
    "deadline": "2027-01-11",
-   "status": "D-19",
+   "status": "D-18",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1593,6 +1641,22 @@
    "deadline": "",
    "status": "",
    "employment": "기타",
+   "is_target": false
+  },
+  {
+   "id": "chunhae:5948",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5948&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNDImbGV0dGVyX25vPTU5Njcmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[기획처] 조교 채용 공고(기획처)(~12/17)",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-11",
+   "deadline": "2026-12-17",
+   "status": "",
+   "employment": "교원·강사·연구직",
    "is_target": false
   },
   {
@@ -1865,7 +1929,7 @@
    "category": "무기계약직 외 2",
    "posted": "2026-12-09",
    "deadline": "2026-12-23",
-   "status": "진행중",
+   "status": "마감",
    "employment": "무기계약직",
    "is_target": true
   },
@@ -1996,7 +2060,7 @@
    "category": "비정규직",
    "posted": "2026-12-08",
    "deadline": "2026-12-23",
-   "status": "진행중",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -2012,7 +2076,7 @@
    "category": "비정규직",
    "posted": "2026-12-08",
    "deadline": "2026-12-23",
-   "status": "진행중",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -2415,7 +2479,7 @@
    "category": "무기계약직",
    "posted": "2026-12-02",
    "deadline": "2026-12-23",
-   "status": "진행중",
+   "status": "마감",
    "employment": "무기계약직",
    "is_target": true
   },
