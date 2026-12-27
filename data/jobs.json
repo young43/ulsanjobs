@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-27 19:56",
+ "generated_at": "2026-12-28 02:17",
  "days": 60,
- "cutoff": "2026-10-28",
- "count": 320,
+ "cutoff": "2026-10-29",
+ "count": 321,
  "sources": [
   {
    "source": "잡알리오",
-   "fetched": 88,
-   "kept": 88,
+   "fetched": 84,
+   "kept": 84,
    "dropped_result_notice": 0,
    "note": "중앙 공공기관",
    "error": ""
@@ -47,7 +47,7 @@
   {
    "source": "울산 중구",
    "fetched": 195,
-   "kept": 71,
+   "kept": 70,
    "dropped_result_notice": 49,
    "note": "채용공고",
    "error": ""
@@ -79,8 +79,8 @@
   {
    "source": "울주군",
    "fetched": 10,
-   "kept": 6,
-   "dropped_result_notice": 4,
+   "kept": 7,
+   "dropped_result_notice": 3,
    "note": "채용공고",
    "error": ""
   },
@@ -110,11 +110,11 @@
   },
   {
    "source": "춘해보건대학교",
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 40,
+   "kept": 40,
    "dropped_result_notice": 0,
-   "note": "",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ch.ac.kr', port=443): Max retries exceeded with url: /board/board.php?site_id=main&TREE_NO"
+   "note": "공지사항 중 채용글",
+   "error": ""
   },
   {
    "source": "울산과학대학교",
@@ -136,7 +136,7 @@
    "source": "UNIST",
    "fetched": 72,
    "kept": 15,
-   "dropped_result_notice": 28,
+   "dropped_result_notice": 27,
    "note": "채용공고",
    "error": ""
   }
@@ -172,7 +172,7 @@
    "category": "",
    "posted": "2026-12-28",
    "deadline": "2027-01-08",
-   "status": "D-12",
+   "status": "D-11",
    "employment": "기타",
    "is_target": false
   },
@@ -448,7 +448,7 @@
    "category": "",
    "posted": "2026-12-23",
    "deadline": "2027-01-05",
-   "status": "D-9",
+   "status": "D-8",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -921,8 +921,24 @@
    "category": "",
    "posted": "2026-12-21",
    "deadline": "2027-01-07",
-   "status": "D-11",
+   "status": "D-10",
    "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
+   "id": "chunhae:5967",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5967&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxODMmbGV0dGVyX25vPTU5Njkmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[학생처] 제31회 (재)부산진구장학회 장학생 선발계획 공고",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "status": "",
+   "employment": "기타",
    "is_target": false
   },
   {
@@ -940,22 +956,6 @@
    "status": "",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "ulju:69091",
-   "source": "울주군 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=69091&mId=0403030100",
-   "title": "2027년 삼동면 주민자치센터 프로그램(파크골프) 강사 모집 공고",
-   "org": "울주군 삼동면",
-   "org_type": "지자체",
-   "location": "울산 울주군",
-   "category": "울산광역시 울주군 삼동면 공고 제2026-39호",
-   "posted": "2026-12-21",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
   },
   {
    "id": "unist:312567",
@@ -1002,7 +1002,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2027-01-08",
-   "status": "D-12",
+   "status": "D-11",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1019,7 +1019,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2026-12-31",
-   "status": "D-4",
+   "status": "D-3",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1217,7 +1217,7 @@
    "category": "",
    "posted": "2026-12-17",
    "deadline": "2026-12-27",
-   "status": "D-DAY",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1234,7 +1234,7 @@
    "category": "",
    "posted": "2026-12-17",
    "deadline": "2026-12-28",
-   "status": "D-1",
+   "status": "마감",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1300,7 +1300,7 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2026-12-31",
-   "status": "D-4",
+   "status": "D-3",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1333,7 +1333,39 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2027-01-04",
-   "status": "D-8",
+   "status": "D-7",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
+   "id": "chunhae:5953",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5953&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNTgmbGV0dGVyX25vPTU5Njkmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[기획처] 조교 채용 공고(치위생과)(~12/22)",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-22",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
+   "id": "chunhae:5966",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5966&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNjEmbGV0dGVyX25vPTU5Njkmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[교무처] 2027학년도 1학기 교수 채용 공고(~12.29(화)까지)",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-29",
+   "status": "",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1480,6 +1512,22 @@
    "deadline": "",
    "status": "",
    "employment": "기타",
+   "is_target": false
+  },
+  {
+   "id": "ulju:68952",
+   "source": "울주군 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=68952&mId=0403030100",
+   "title": "울산광역시 울주군 지방임기제공무원 임용시험 시행계획 공고(울산옹기박물관 학예업무)",
+   "org": "울주군 총무과",
+   "org_type": "지자체",
+   "location": "울산 울주군",
+   "category": "울산광역시 울주군 공고 제2026-3291호",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "status": "",
+   "employment": "공무원(임기제·개방형)",
    "is_target": false
   },
   {
@@ -1720,7 +1768,7 @@
    "category": "",
    "posted": "2026-12-11",
    "deadline": "2027-01-11",
-   "status": "D-15",
+   "status": "D-14",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1754,6 +1802,22 @@
    "deadline": "",
    "status": "",
    "employment": "기타",
+   "is_target": false
+  },
+  {
+   "id": "chunhae:5951",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5951&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNDImbGV0dGVyX25vPTU5Njkmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[기획처] 조교 채용 공고(기획처)(~12/17)",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-11",
+   "deadline": "2026-12-17",
+   "status": "",
+   "employment": "교원·강사·연구직",
    "is_target": false
   },
   {
@@ -2275,6 +2339,22 @@
    "is_target": true
   },
   {
+   "id": "chunhae:5961",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5961&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxMDImbGV0dGVyX25vPTU5Njkmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[보건실] 식품의약품안전처, 제14기 의약품안전지킴이 모집 홍보입니다.",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-07",
+   "deadline": "",
+   "status": "",
+   "employment": "기타",
+   "is_target": false
+  },
+  {
    "id": "alio:307870",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -2675,6 +2755,22 @@
    "deadline": "",
    "status": "",
    "employment": "기타",
+   "is_target": false
+  },
+  {
+   "id": "ulju:68657",
+   "source": "울주군 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=68657&mId=0403030100",
+   "title": "2027년 상반기 온양읍 주민자치센터 프로그램 강사 모집 공고",
+   "org": "울주군 온양읍",
+   "org_type": "지자체",
+   "location": "울산 울주군",
+   "category": "울산광역시 울주군 온양읍 공고 제2026-78호",
+   "posted": "2026-12-01",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
    "is_target": false
   },
   {
@@ -5221,86 +5317,6 @@
    "category": "비정규직",
    "posted": "2026-10-29",
    "deadline": "2026-11-12",
-   "status": "마감",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "alio:306390",
-   "source": "잡알리오",
-   "source_kind": "중앙 공공기관",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=306390",
-   "title": "한국도로공사 부산경남본부 관내 지사(울산, 양산, 창원, 진주, 산청, 경주, 창녕, 고성, 서울산, 밀양, 합천) 제설 기간제근로자(도로관리원) 채용공고",
-   "org": "한국도로공사",
-   "org_type": "공공기관",
-   "location": "울산 외 1",
-   "category": "비정규직",
-   "posted": "2026-10-28",
-   "deadline": "2026-11-04",
-   "status": "마감",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "alio:306391",
-   "source": "잡알리오",
-   "source_kind": "중앙 공공기관",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=306391",
-   "title": "한국도로공사 부산경남본부 관내 지사(울산, 양산, 진주, 산청, 창녕, 고성, 서울산, 밀양, 합천) 제설 기간제근로자(운전원) 채용공고",
-   "org": "한국도로공사",
-   "org_type": "공공기관",
-   "location": "울산 외 1",
-   "category": "비정규직",
-   "posted": "2026-10-28",
-   "deadline": "2026-11-04",
-   "status": "마감",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "alio:306444",
-   "source": "잡알리오",
-   "source_kind": "중앙 공공기관",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=306444",
-   "title": "[한국장애인고용공단 울산지사] 대체 근로자 채용 공고",
-   "org": "한국장애인고용공단",
-   "org_type": "공공기관",
-   "location": "울산",
-   "category": "비정규직 외 1",
-   "posted": "2026-10-28",
-   "deadline": "2026-11-04",
-   "status": "마감",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "junggu:727291",
-   "source": "울산 중구 채용공고",
-   "source_kind": "기초자치단체",
-   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=8&dataSid=727291",
-   "title": "2026년 연말 폐소형가전, 폐형광등 수거인력 기간제근로자 채용..",
-   "org": "울산 중구 환경미화과",
-   "org_type": "지자체",
-   "location": "울산 중구",
-   "category": "",
-   "posted": "2026-10-28",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "alio:307453",
-   "source": "잡알리오",
-   "source_kind": "중앙 공공기관",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307453",
-   "title": "(수정) 한국도로공사 부산경남본부 관내 지사(울산, 양산, 창원, 진주, 산청, 창녕, 고성, 서울산, 밀양, 합천) 제설 기간제근로자(정비원) 채용공고",
-   "org": "한국도로공사",
-   "org_type": "공공기관",
-   "location": "울산 외 1",
-   "category": "비정규직",
-   "posted": "2026-10-28",
-   "deadline": "2026-11-04",
    "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
