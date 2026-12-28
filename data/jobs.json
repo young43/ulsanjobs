@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28 06:49",
+ "generated_at": "2026-12-28 10:56",
  "days": 60,
  "cutoff": "2026-10-29",
- "count": 321,
+ "count": 319,
  "sources": [
   {
    "source": "잡알리오",
@@ -38,9 +38,9 @@
   },
   {
    "source": "울산광역시",
-   "fetched": 128,
-   "kept": 72,
-   "dropped_result_notice": 56,
+   "fetched": 129,
+   "kept": 70,
+   "dropped_result_notice": 59,
    "note": "고시공고",
    "error": ""
   },
@@ -48,7 +48,7 @@
    "source": "울산 중구",
    "fetched": 195,
    "kept": 70,
-   "dropped_result_notice": 49,
+   "dropped_result_notice": 50,
    "note": "채용공고",
    "error": ""
   },
@@ -175,6 +175,22 @@
    "status": "D-11",
    "employment": "기타",
    "is_target": false
+  },
+  {
+   "id": "ulsan:2026-2578",
+   "source": "울산광역시 고시공고",
+   "source_kind": "광역자치단체",
+   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/48148.ulsan?mId=001004002000000000&gosiGbn=A",
+   "title": "2027년 소비자센터 상담원 기간제 근로자 채용 공고",
+   "org": "울산광역시 경제국 상생지원과",
+   "org_type": "지자체",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-28",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
   },
   {
    "id": "alio:308360",
@@ -1024,23 +1040,6 @@
    "is_target": false
   },
   {
-   "id": "uou:건축도시환경학부 교학조교(행정)|2026-12-18",
-   "source": "울산대학교",
-   "source_kind": "대학 자체 채용",
-   "url": "https://recruit.ulsan.ac.kr/",
-   "link_is_board": true,
-   "title": "건축도시환경학부 교학조교(행정)",
-   "org": "울산대학교",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-18",
-   "deadline": "2026-12-24",
-   "status": "마감",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
    "id": "alio:308184",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -1124,7 +1123,7 @@
    "id": "junggu:729011",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
-   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=1&dataSid=729011",
+   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=2&dataSid=729011",
    "title": "2027년 상반기 여권사무 기간제근로자 선발자 공고",
    "org": "울산 중구 자치행정과",
    "org_type": "지자체",
@@ -2680,7 +2679,7 @@
    "id": "junggu:728428",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
-   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=4&dataSid=728428",
+   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=5&dataSid=728428",
    "title": "2027년 농식품 바우처 업무보조 기간제 근로자 채용 공고",
    "org": "울산 중구 경제정책과",
    "org_type": "지자체",
@@ -2852,6 +2851,23 @@
    "deadline": "2026-12-17",
    "status": "",
    "employment": "공무원(임기제·개방형)",
+   "is_target": false
+  },
+  {
+   "id": "uou:스마트도시융합대학 교학행정팀(행정)|2026-11-30",
+   "source": "울산대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://recruit.ulsan.ac.kr/",
+   "link_is_board": true,
+   "title": "스마트도시융합대학 교학행정팀(행정)",
+   "org": "울산대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-07",
+   "status": "마감",
+   "employment": "기타",
    "is_target": false
   },
   {
@@ -3387,7 +3403,7 @@
    "id": "junggu:728146",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
-   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=5&dataSid=728146",
+   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=6&dataSid=728146",
    "title": "2027년 상반기 청사 민원 안내 기간제 근로자 채용 공고",
    "org": "울산 중구 총무과",
    "org_type": "지자체",
@@ -4203,7 +4219,7 @@
    "id": "junggu:727833",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
-   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=6&dataSid=727833",
+   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=7&dataSid=727833",
    "title": "2027 상반기 중구생활문화센터 기간제 근로자 채용 공고",
    "org": "울산 중구 문화관광과",
    "org_type": "지자체",
@@ -4713,22 +4729,6 @@
    "is_target": false
   },
   {
-   "id": "ulsan:2026-2077",
-   "source": "울산광역시 고시공고",
-   "source_kind": "광역자치단체",
-   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47561.ulsan?mId=001004002000000000&gosiGbn=A",
-   "title": "2027년 울산암각화박물관 청사경비 기간제근로자 채용공고",
-   "org": "울산광역시 문화관광체육국 문화유산과",
-   "org_type": "지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-11",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
    "id": "junggu:727692",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
@@ -4809,22 +4809,6 @@
    "is_target": false
   },
   {
-   "id": "ulsan:2026-2110",
-   "source": "울산광역시 고시공고",
-   "source_kind": "광역자치단체",
-   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47602.ulsan?mId=001004002000000000&gosiGbn=A",
-   "title": "서울주소방서 부대장 및 지역대장 선발 계획",
-   "org": "울산광역시 서울주소방서 재난대응과",
-   "org_type": "지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-10",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
-  },
-  {
    "id": "uou:공유대학사업단 계약직(선임급) 채용|2026-11-10",
    "source": "울산대학교",
    "source_kind": "대학 자체 채용",
@@ -4840,22 +4824,6 @@
    "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "ulsan:2026-2108",
-   "source": "울산광역시 고시공고",
-   "source_kind": "광역자치단체",
-   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47599.ulsan?mId=001004002000000000&gosiGbn=A",
-   "title": "‘(가칭)미래차정비교육원 설립 및 울산 유치’타당성 수립 용역 제안서 평가위원(후보자) 모집 공고",
-   "org": "울산광역시 교통국 교통관리과",
-   "org_type": "지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-10",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
   },
   {
    "id": "junggu:727616",
@@ -5005,7 +4973,7 @@
    "id": "junggu:727635",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
-   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=7&dataSid=727635",
+   "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&menuCd=DOM_000000102004002000&paging=ok&startPage=8&dataSid=727635",
    "title": "2026년 4차 불법 노상적치물 및 노점 단속 지원 기간제근로자..",
    "org": "울산 중구 건설과",
    "org_type": "지자체",
