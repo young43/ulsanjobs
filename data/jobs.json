@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29 12:25",
+ "generated_at": "2026-12-29 20:57",
  "days": 60,
  "cutoff": "2026-10-30",
- "count": 313,
+ "count": 316,
  "sources": [
   {
    "source": "잡알리오",
@@ -55,8 +55,8 @@
   {
    "source": "울산 남구",
    "fetched": 10,
-   "kept": 2,
-   "dropped_result_notice": 8,
+   "kept": 4,
+   "dropped_result_notice": 6,
    "note": "새올 채용공고(링크는 게시판)",
    "error": ""
   },
@@ -78,8 +78,8 @@
   },
   {
    "source": "울주군",
-   "fetched": 7,
-   "kept": 4,
+   "fetched": 8,
+   "kept": 5,
    "dropped_result_notice": 3,
    "note": "채용공고",
    "error": ""
@@ -176,6 +176,57 @@
    "is_target": false
   },
   {
+   "id": "uou:SW중심대학사업단 연구교수 채용 공고|2026-12-29",
+   "source": "울산대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://recruit.ulsan.ac.kr/",
+   "link_is_board": true,
+   "title": "SW중심대학사업단 연구교수 채용 공고",
+   "org": "울산대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-29",
+   "deadline": "2027-01-07",
+   "status": "D-9",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
+   "id": "eminwon:eminwon.ulsannamgu.go.kr:55694",
+   "source": "울산 남구 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
+   "link_is_board": true,
+   "title": "2027년도 남구보건소 건강증진계 기간제근로자(간호사, 영양사) 채용 재...",
+   "org": "울산 남구 건강행복과",
+   "org_type": "지자체",
+   "location": "울산 남구",
+   "category": "",
+   "posted": "2026-12-29",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
+   "id": "eminwon:eminwon.ulsannamgu.go.kr:55695",
+   "source": "울산 남구 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.ulsannamgu.go.kr/cop/bbs/selectSaeolHireList.do",
+   "link_is_board": true,
+   "title": "2027년 지역사회중심재활사업 기간제근로자 채용 공고(물리치료사)",
+   "org": "울산 남구 보건관리과",
+   "org_type": "지자체",
+   "location": "울산 남구",
+   "category": "",
+   "posted": "2026-12-29",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
    "id": "junggu:729331",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
@@ -190,6 +241,22 @@
    "status": "",
    "employment": "기간제·계약직",
    "is_target": true
+  },
+  {
+   "id": "ulju:69191",
+   "source": "울주군 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.ulju.ulsan.kr/ulju/unit/employ/view.do?notAncmtMgtNo=69191&mId=0403030100",
+   "title": "2027년 두동면 어반스케치 강사 모집 공고",
+   "org": "울주군 두동면",
+   "org_type": "지자체",
+   "location": "울산 울주군",
+   "category": "울산광역시 울주군 두동면 공고 제2026-41호",
+   "posted": "2026-12-29",
+   "deadline": "",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
   },
   {
    "id": "uou:중구 어린이·사회복지급식관리지원센터 팀원 채용|2026-12-28",
@@ -846,7 +913,7 @@
    "source": "나라일터",
    "source_kind": "국가·지자체·공공기관",
    "url": "https://gojobs.go.kr/apmView.do?empmnsn=402719&menuNo=401",
-   "title": "울산광역시교육청 일반임기제공무원(창의누리관 운영, 관용차량 운행 및 유지관리) 임용시험 공고",
+   "title": "울산광역시교육청 일반임기제공무원(창의누리관 운영, 관용차량 운행 및 유지관리) 임용시험 변경 공고",
    "org": "울산광역시교육청",
    "org_type": "공공기관·지자체",
    "location": "울산",
@@ -973,10 +1040,10 @@
    "is_target": false
   },
   {
-   "id": "chunhae:5967",
+   "id": "chunhae:5968",
    "source": "춘해보건대학교",
    "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5967&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxODMmbGV0dGVyX25vPTU5Njkmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5968&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxODMmbGV0dGVyX25vPTU5NzAmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
    "title": "[학생처] 제31회 (재)부산진구장학회 장학생 선발계획 공고",
    "org": "춘해보건대학교",
    "org_type": "대학·연구기관",
@@ -1388,7 +1455,7 @@
    "id": "chunhae:5953",
    "source": "춘해보건대학교",
    "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5953&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNTgmbGV0dGVyX25vPTU5Njkmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5953&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNTgmbGV0dGVyX25vPTU5NzAmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
    "title": "[기획처] 조교 채용 공고(치위생과)(~12/22)",
    "org": "춘해보건대학교",
    "org_type": "대학·연구기관",
@@ -1401,10 +1468,10 @@
    "is_target": false
   },
   {
-   "id": "chunhae:5966",
+   "id": "chunhae:5967",
    "source": "춘해보건대학교",
    "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5966&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNjEmbGV0dGVyX25vPTU5Njkmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5967&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNjEmbGV0dGVyX25vPTU5NzAmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
    "title": "[교무처] 2027학년도 1학기 교수 채용 공고(~12.29(화)까지)",
    "org": "춘해보건대학교",
    "org_type": "대학·연구기관",
@@ -1856,7 +1923,7 @@
    "id": "chunhae:5951",
    "source": "춘해보건대학교",
    "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5951&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNDImbGV0dGVyX25vPTU5Njkmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5951&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNDImbGV0dGVyX25vPTU5NzAmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
    "title": "[기획처] 조교 채용 공고(기획처)(~12/17)",
    "org": "춘해보건대학교",
    "org_type": "대학·연구기관",
@@ -2387,10 +2454,10 @@
    "is_target": true
   },
   {
-   "id": "chunhae:5961",
+   "id": "chunhae:5962",
    "source": "춘해보건대학교",
    "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5961&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxMDImbGV0dGVyX25vPTU5Njkmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5962&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxMDImbGV0dGVyX25vPTU5NzAmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
    "title": "[보건실] 식품의약품안전처, 제14기 의약품안전지킴이 모집 홍보입니다.",
    "org": "춘해보건대학교",
    "org_type": "대학·연구기관",
@@ -2674,23 +2741,6 @@
    "deadline": "",
    "status": "",
    "employment": "기타",
-   "is_target": false
-  },
-  {
-   "id": "uou:앵커사업단 연구원 채용|2026-12-02",
-   "source": "울산대학교",
-   "source_kind": "대학 자체 채용",
-   "url": "https://recruit.ulsan.ac.kr/",
-   "link_is_board": true,
-   "title": "앵커사업단 연구원 채용",
-   "org": "울산대학교",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-08",
-   "status": "마감",
-   "employment": "교원·강사·연구직",
    "is_target": false
   },
   {
