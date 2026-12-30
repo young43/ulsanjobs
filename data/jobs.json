@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30 04:32",
+ "generated_at": "2026-12-30 10:06",
  "days": 60,
  "cutoff": "2026-10-31",
- "count": 311,
+ "count": 257,
  "sources": [
   {
    "source": "잡알리오",
@@ -14,9 +14,9 @@
   },
   {
    "source": "나라일터",
-   "fetched": 64,
-   "kept": 37,
-   "dropped_result_notice": 10,
+   "fetched": 0,
+   "kept": 0,
+   "dropped_result_notice": 0,
    "note": "국가·지자체·공공기관",
    "error": ""
   },
@@ -134,11 +134,11 @@
   },
   {
    "source": "UNIST",
-   "fetched": 72,
-   "kept": 17,
-   "dropped_result_notice": 27,
-   "note": "채용공고",
-   "error": ""
+   "fetched": 0,
+   "kept": 0,
+   "dropped_result_notice": 0,
+   "note": "",
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   }
  ],
  "jobs": [
@@ -160,6 +160,22 @@
    "is_target": false
   },
   {
+   "id": "ulsan:2026-2629",
+   "source": "울산광역시 고시공고",
+   "source_kind": "광역자치단체",
+   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/48223.ulsan?mId=001004002000000000&gosiGbn=A",
+   "title": "2027년 기간제근로자(공동주택관리 지원센터 상담원 분야) 채용계획 공고",
+   "org": "울산광역시 건설주택국 건축정책과",
+   "org_type": "지자체",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-30",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
    "id": "alio:308437",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -174,22 +190,6 @@
    "status": "진행중",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "unist:312974",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312974&article.offset=0&articleLimit=10",
-   "title": "[2027년 3-1차] 공과대학 연구원 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-29",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
   },
   {
    "id": "uou:SW중심대학사업단 연구교수 채용 공고|2026-12-29",
@@ -325,22 +325,6 @@
    "is_target": true
   },
   {
-   "id": "unist:312967",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312967&article.offset=0&articleLimit=10",
-   "title": "동남권 R&D 지역자율 사업단 연구원 채용 공고(2027년 1차)",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-28",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
    "id": "alio:308405",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -419,22 +403,6 @@
    "deadline": "",
    "status": "",
    "employment": "기타",
-   "is_target": false
-  },
-  {
-   "id": "gojobs:402962",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402962&menuNo=401",
-   "title": "울산광역시 북구 임기제공무원 임용시험 시행계획 공고(방재안전, 주민자치, 친환경급식, 농지관리)",
-   "org": "울산광역시 북구",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-24",
-   "deadline": "2027-01-08",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
    "is_target": false
   },
   {
@@ -698,38 +666,6 @@
    "is_target": true
   },
   {
-   "id": "gojobs:402831",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402831&menuNo=401",
-   "title": "부산지방고용노동청(울산동부지청) 공무직근로자 모집 공고",
-   "org": "고용노동부 부산지방고용노동청",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-23",
-   "deadline": "2026-12-31",
-   "status": "",
-   "employment": "공무직",
-   "is_target": true
-  },
-  {
-   "id": "unist:312884",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312884&article.offset=0&articleLimit=10",
-   "title": "[AI융합대학 교학팀 2027-1차] 행정연구원 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-23",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
    "id": "alio:308272",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -812,22 +748,6 @@
    "is_target": true
   },
   {
-   "id": "gojobs:402833",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402833&menuNo=401",
-   "title": "(외솔기념관 운영 및 학예연구) 울산광역시 중구 임기제공무원 임용시험 시행계획 공고",
-   "org": "울산광역시 중구",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-23",
-   "deadline": "2027-01-06",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
-  },
-  {
    "id": "junggu:729203",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
@@ -844,22 +764,6 @@
    "is_target": false
   },
   {
-   "id": "gojobs:402836",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402836&menuNo=401",
-   "title": "(대체인력뱅크) 울산광역시 중구 임기제공무원 임용시험 시행계획 공고",
-   "org": "울산광역시 중구",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-23",
-   "deadline": "2027-01-06",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
    "id": "junggu:729204",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
@@ -874,70 +778,6 @@
    "status": "",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "gojobs:402720",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402720&menuNo=401",
-   "title": "울산광역시교육청 한시임기제공무원(교육정책연구소 연구원) 임용시험 공고",
-   "org": "울산광역시교육청",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-22",
-   "deadline": "2027-01-04",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "gojobs:402719",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402719&menuNo=401",
-   "title": "울산광역시교육청 일반임기제공무원(창의누리관 운영, 관용차량 운행 및 유지관리) 임용시험 변경 공고",
-   "org": "울산광역시교육청",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-22",
-   "deadline": "2027-01-04",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
-  },
-  {
-   "id": "gojobs:402722",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402722&menuNo=401",
-   "title": "울산광역시교육청 시간선택제임기제공무원(장애인무용단원) 임용시험 공고",
-   "org": "울산광역시교육청",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-22",
-   "deadline": "2027-01-04",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "gojobs:402716",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402716&menuNo=401",
-   "title": "울산광역시교육청 개방형직위(교육소통협력과장) 공개모집 공고",
-   "org": "울산광역시교육청",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-22",
-   "deadline": "2027-01-04",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
   },
   {
    "id": "eminwon:eminwon.donggu.ulsan.kr:28934",
@@ -990,22 +830,6 @@
    "is_target": true
   },
   {
-   "id": "gojobs:402561",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402561&menuNo=401",
-   "title": "울산청소년비행예방센터 공무직 근로자(정신건강임상심리사) 채용 공고",
-   "org": "법무부 부산소년원 울산청소년비행예방센터",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-21",
-   "deadline": "2027-01-04",
-   "status": "",
-   "employment": "공무직",
-   "is_target": true
-  },
-  {
    "id": "uou:경영경제융합학부 회계학트랙 조교(행정)|2026-12-21",
    "source": "울산대학교",
    "source_kind": "대학 자체 채용",
@@ -1053,38 +877,6 @@
    "status": "",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "unist:312567",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312567&article.offset=0&articleLimit=10",
-   "title": "[2027년 1차] AI융합대학 연구원 신규 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-20",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
-   "id": "gojobs:402496",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402496&menuNo=401",
-   "title": "울산광역시 임기제공무원 임용시험 시행계획 공고(송무)",
-   "org": "울산광역시",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-18",
-   "deadline": "2026-12-31",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
   },
   {
    "id": "uou:디자인융합학부 교학조교(행정)|2026-12-18",
@@ -1167,22 +959,6 @@
    "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "unist:312563",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312563&article.offset=0&articleLimit=10",
-   "title": "[2027년 3차] 공과대학 연구원 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-18",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
   },
   {
    "id": "junggu:729020",
@@ -1385,22 +1161,6 @@
    "is_target": true
   },
   {
-   "id": "unist:312459",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312459&article.offset=10&articleLimit=10",
-   "title": "노바투스대학원 연구원 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
    "id": "uou:경영·공공정책대학 교학행정팀 교학조교(행정)|2026-12-16",
    "source": "울산대학교",
    "source_kind": "대학 자체 채용",
@@ -1482,22 +1242,6 @@
    "is_target": false
   },
   {
-   "id": "unist:312481",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312481&article.offset=10&articleLimit=10",
-   "title": "2026-13차 자연과학대학 연구원 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
    "id": "uou:앵커사업단 연구원 채용|2026-12-15",
    "source": "울산대학교",
    "source_kind": "대학 자체 채용",
@@ -1513,22 +1257,6 @@
    "status": "마감",
    "employment": "교원·강사·연구직",
    "is_target": false
-  },
-  {
-   "id": "unist:312445",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312445&article.offset=10&articleLimit=10",
-   "title": "UNIST 안전시설관리본부 시설팀 육아휴직 대체 인력(전문계약직(기계)) 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-15",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
   },
   {
    "id": "junggu:728843",
@@ -1688,22 +1416,6 @@
    "posted": "2026-12-14",
    "deadline": "2026-12-29",
    "status": "마감",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "gojobs:402306",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=402306&menuNo=401",
-   "title": "2027년 울산시립미술관 기간제근로자(전시운영보조) 채용 공고",
-   "org": "울산광역시 울산시립미술관",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-14",
-   "deadline": "2026-12-24",
-   "status": "",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -2322,22 +2034,6 @@
    "is_target": false
   },
   {
-   "id": "gojobs:401523",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=401523&menuNo=401",
-   "title": "(재)2028울산국제정원박람회조직위원회 임원(비상임감사) 후보자 재모집",
-   "org": "재단법인2028울산국제정원박람회조직위원회",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-08",
-   "deadline": "2026-12-22",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
-  },
-  {
    "id": "uou:울산대학교 산학협력단 연구기획팀 계약직원 신규채용|2026-12-07",
    "source": "울산대학교",
    "source_kind": "대학 자체 채용",
@@ -2516,22 +2212,6 @@
    "is_target": true
   },
   {
-   "id": "unist:312236",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312236&article.offset=10&articleLimit=10",
-   "title": "UNIST 공과대학 에너지화학공학과 계약직(육아휴직 대체인력) 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
    "id": "eminwon:eminwon.bukgu.ulsan.kr:45654",
    "source": "울산 북구 채용공고",
    "source_kind": "기초자치단체",
@@ -2628,22 +2308,6 @@
    "status": "",
    "employment": "기타",
    "is_target": false
-  },
-  {
-   "id": "unist:312224",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312224&article.offset=20&articleLimit=10",
-   "title": "2026년 행정처 인사팀 연구원(계약직) 채용 재공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
   },
   {
    "id": "alio:307707",
@@ -2807,22 +2471,6 @@
    "is_target": false
   },
   {
-   "id": "gojobs:400992",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=400992&menuNo=401",
-   "title": "고용노동부고객상담센터(울산센터)공무직근로자(책임전화상담원) 공개 경쟁 채용 공고",
-   "org": "고용노동부 고용노동부고객상담센터",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-15",
-   "status": "",
-   "employment": "공무직",
-   "is_target": true
-  },
-  {
    "id": "ulsan:2026-2334",
    "source": "울산광역시 고시공고",
    "source_kind": "광역자치단체",
@@ -2886,54 +2534,6 @@
    "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "gojobs:400888",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=400888&menuNo=401",
-   "title": "울산광역시 임기제공무원 임용시험 시행계획 재공고(농기계 수리지도)",
-   "org": "울산광역시",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-11",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
-  },
-  {
-   "id": "gojobs:400889",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=400889&menuNo=401",
-   "title": "울산광역시 임기제공무원 임용시험 시행 계획(공공정책협력)",
-   "org": "울산광역시",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-14",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
-  },
-  {
-   "id": "gojobs:400895",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=400895&menuNo=401",
-   "title": "울산광역시 개방형직위 공개모집(AX정책관)",
-   "org": "울산광역시",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-17",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
   },
   {
    "id": "uou:스마트도시융합대학 교학행정팀(행정)|2026-11-30",
@@ -3031,22 +2631,6 @@
    "status": "",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "unist:312104",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=312104&article.offset=20&articleLimit=10",
-   "title": "2026년 울산과학기술원 제4차 직원 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-30",
-   "deadline": "",
-   "status": "",
-   "employment": "정규직",
-   "is_target": false
   },
   {
    "id": "alio:307542",
@@ -3162,22 +2746,6 @@
    "is_target": false
   },
   {
-   "id": "gojobs:400769",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=400769&menuNo=401",
-   "title": "2026년 울산광역시 기간제근로자(청사 관리원) 채용시험 계획 공고",
-   "org": "울산광역시",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-07",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
    "id": "ulsan:2026-2305",
    "source": "울산광역시 고시공고",
    "source_kind": "광역자치단체",
@@ -3226,22 +2794,6 @@
    "is_target": true
   },
   {
-   "id": "gojobs:400759",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=400759&menuNo=401",
-   "title": "울산광역시 동구보건소 지역보건 의료서비스 의사(업무대행)",
-   "org": "울산광역시 동구",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-26",
-   "deadline": "2026-11-30",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
-  },
-  {
    "id": "ulsan:2026-14",
    "source": "울산광역시 고시공고",
    "source_kind": "광역자치단체",
@@ -3274,22 +2826,6 @@
    "is_target": false
   },
   {
-   "id": "gojobs:309006",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=309006&menuNo=401",
-   "title": "2026년 제4회 울산광역시중구의회 임기제공무원 임용시험 시행계획 공고",
-   "org": "울산광역시 중구 의회사무국",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-04",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
-  },
-  {
    "id": "ulsan:2026-93",
    "source": "울산광역시 고시공고",
    "source_kind": "광역자치단체",
@@ -3319,22 +2855,6 @@
    "deadline": "",
    "status": "",
    "employment": "기타",
-   "is_target": false
-  },
-  {
-   "id": "gojobs:309016",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=309016&menuNo=401",
-   "title": "울산광역시 북구 임기제공무원 임용시험 시행계획 재공고(공공데이터 및 데이터기반 행정)",
-   "org": "울산광역시 북구",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-25",
-   "deadline": "2026-12-07",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
    "is_target": false
   },
   {
@@ -3557,22 +3077,6 @@
    "category": "",
    "posted": "2026-11-24",
    "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "gojobs:400376",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=400376&menuNo=401",
-   "title": "2026년 울산광역시 기간제근로자(비서) 채용시험 계획 공고",
-   "org": "울산광역시",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-24",
-   "deadline": "2026-12-04",
    "status": "",
    "employment": "기간제·계약직",
    "is_target": true
@@ -3962,22 +3466,6 @@
    "is_target": true
   },
   {
-   "id": "gojobs:400107",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=400107&menuNo=401",
-   "title": "(재)2028울산국제정원박람회조직위원회 임원(비상임이사‧감사) 후보자 공개모집",
-   "org": "재단법인2028울산국제정원박람회조직위원회",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-20",
-   "deadline": "2026-12-04",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
-  },
-  {
    "id": "ulsan:2026-2145",
    "source": "울산광역시 고시공고",
    "source_kind": "광역자치단체",
@@ -4106,22 +3594,6 @@
    "is_target": true
   },
   {
-   "id": "unist:311745",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311745&article.offset=20&articleLimit=10",
-   "title": "[2027년 2차] 공과대학 연구원 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-18",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
    "id": "junggu:727881",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
@@ -4232,22 +3704,6 @@
    "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "unist:311700",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311700&article.offset=20&articleLimit=10",
-   "title": "UNIST Pioneers 교육혁신팀 연구원 채용 공고(2026년 4차)",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-17",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
   },
   {
    "id": "alio:307150",
@@ -4442,22 +3898,6 @@
    "is_target": true
   },
   {
-   "id": "gojobs:308708",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=308708&menuNo=401",
-   "title": "2026년 제2회 울산광역시 공무직근로자 채용시험 계획 공고",
-   "org": "울산광역시",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-16",
-   "deadline": "2026-11-27",
-   "status": "",
-   "employment": "공무직",
-   "is_target": true
-  },
-  {
    "id": "ulsan:2026-2143",
    "source": "울산광역시 고시공고",
    "source_kind": "광역자치단체",
@@ -4472,22 +3912,6 @@
    "status": "",
    "employment": "공무직",
    "is_target": true
-  },
-  {
-   "id": "unist:311679",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311679&article.offset=20&articleLimit=10",
-   "title": "2026-12차 자연과학대학 연구원 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-16",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
   },
   {
    "id": "junggu:727754",
@@ -4538,22 +3962,6 @@
    "is_target": true
   },
   {
-   "id": "unist:311661",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311661&article.offset=30&articleLimit=10",
-   "title": "[2026년 12차] AI융합대학 연구원 신규 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-13",
-   "deadline": "",
-   "status": "",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
    "id": "junggu:727753",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
@@ -4562,22 +3970,6 @@
    "org": "울산 중구 노인장애인과",
    "org_type": "지자체",
    "location": "울산 중구",
-   "category": "",
-   "posted": "2026-11-13",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "ulsan:2026-2140",
-   "source": "울산광역시 고시공고",
-   "source_kind": "광역자치단체",
-   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47634.ulsan?mId=001004002000000000&gosiGbn=A",
-   "title": "2027년 울산수목원 기간제근로자 채용계획 공고",
-   "org": "울산광역시 수목원관리사무소",
-   "org_type": "지자체",
-   "location": "울산",
    "category": "",
    "posted": "2026-11-13",
    "deadline": "",
@@ -4602,38 +3994,6 @@
    "is_target": true
   },
   {
-   "id": "gojobs:308408",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=308408&menuNo=401",
-   "title": "울산광역시 임기제공무원 임용시험 시행계획(시내버스 노선체계 개편 및 운행관리, 농기계수리지도)",
-   "org": "울산광역시",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-12",
-   "deadline": "2026-11-25",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
-  },
-  {
-   "id": "gojobs:308409",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=308409&menuNo=401",
-   "title": "울산광역시 개방형직위 공개 모집(농업기술센터 소장)",
-   "org": "울산광역시",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-12",
-   "deadline": "2026-11-27",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
-  },
-  {
    "id": "alio:306944",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -4648,54 +4008,6 @@
    "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "gojobs:308228",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=308228&menuNo=401",
-   "title": "[제2026-122호]2026년도 제6차 울산광역시장애아동·발달장애인지원센터(울산개인별지원1팀) 기간제 계약직(장애인 제한) 채용 공고",
-   "org": "한국장애인개발원",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-12",
-   "deadline": "2026-11-27",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "unist:311640",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311640&article.offset=30&articleLimit=10",
-   "title": "UNIST 학부대학 교학팀 행정 연구원(계약직) 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-12",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "gojobs:308127",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=308127&menuNo=401",
-   "title": "울산광역시 북구 임기제공무원 임용시험 시행계획 재공고(방재안전)",
-   "org": "울산광역시 북구",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-11",
-   "deadline": "2026-11-23",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
   },
   {
    "id": "junggu:727692",
@@ -4762,22 +4074,6 @@
    "is_target": true
   },
   {
-   "id": "gojobs:308031",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=308031&menuNo=401",
-   "title": "울산광역시 북구 임기제공무원 임용시험 시행계획 공고(주민자치, 쇠부리캐릭터, 공공데이터, 방문건강관리)",
-   "org": "울산광역시 북구",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-10",
-   "deadline": "2026-11-20",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
-  },
-  {
    "id": "junggu:727616",
    "source": "울산 중구 채용공고",
    "source_kind": "기초자치단체",
@@ -4794,38 +4090,6 @@
    "is_target": false
   },
   {
-   "id": "gojobs:307913",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=307913&menuNo=401",
-   "title": "서울주택도시개발공사 임대공급관리원 육아휴직 대체인력 채용 공고",
-   "org": "서울주택도시개발공사",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-09",
-   "deadline": "2026-11-20",
-   "status": "",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "gojobs:307912",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=307912&menuNo=401",
-   "title": "서울주택도시개발공사 공무직(미화원) 채용 공고",
-   "org": "서울주택도시개발공사",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-09",
-   "deadline": "2026-11-20",
-   "status": "",
-   "employment": "공무직",
-   "is_target": true
-  },
-  {
    "id": "alio:306838",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -4838,22 +4102,6 @@
    "posted": "2026-11-09",
    "deadline": "2026-11-19",
    "status": "마감",
-   "employment": "정규직",
-   "is_target": false
-  },
-  {
-   "id": "gojobs:307888",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=307888&menuNo=401",
-   "title": "2027년 한국법무보호복지공단 울산지부 보호직(육아휴직대체직) 공개경쟁채용시험 공고",
-   "org": "한국법무보호복지공단",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-09",
-   "deadline": "2026-11-24",
-   "status": "",
    "employment": "정규직",
    "is_target": false
   },
@@ -4886,38 +4134,6 @@
    "posted": "2026-11-09",
    "deadline": "2026-11-24",
    "status": "마감",
-   "employment": "기간제·계약직",
-   "is_target": true
-  },
-  {
-   "id": "gojobs:307885",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=307885&menuNo=401",
-   "title": "2026년 한국법무보호복지공단 울산지부 심리상담직(육아휴직대체직) 경력경쟁채용시험 공고",
-   "org": "한국법무보호복지공단",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-09",
-   "deadline": "2026-11-24",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
-  },
-  {
-   "id": "gojobs:307877",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=307877&menuNo=401",
-   "title": "2026년 울산광역시 직원식당 기간제근로자(조리원) 채용시험 계획 공고",
-   "org": "울산광역시",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-09",
-   "deadline": "2026-11-20",
-   "status": "",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -5002,22 +4218,6 @@
    "is_target": true
   },
   {
-   "id": "gojobs:307689",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=307689&menuNo=401",
-   "title": "2026년도 제8회 울산광역시 동구 지방임기제공무원 임용시험 시행계획 공고(역학조사관, 청년센터 운영지원)",
-   "org": "울산광역시 동구",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-06",
-   "deadline": "2026-11-18",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
-  },
-  {
    "id": "alio:306750",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -5032,22 +4232,6 @@
    "status": "마감",
    "employment": "무기계약직",
    "is_target": true
-  },
-  {
-   "id": "gojobs:306225",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=306225&menuNo=401",
-   "title": "울산광역시 울주군 보건소장(개방형직위) 임용시험계획 공고",
-   "org": "울산광역시 울주군",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-05",
-   "deadline": "2026-11-20",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
   },
   {
    "id": "alio:306723",
@@ -5082,22 +4266,6 @@
    "is_target": true
   },
   {
-   "id": "gojobs:307487",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=307487&menuNo=401",
-   "title": "2026년 제3회 울산광역시 남구의회 임기제공무원(정책지원관) 채용시험 공고",
-   "org": "울산광역시 남구 의회사무국",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-04",
-   "deadline": "2026-11-19",
-   "status": "",
-   "employment": "공무원(임기제·개방형)",
-   "is_target": false
-  },
-  {
    "id": "alio:306468",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -5111,38 +4279,6 @@
    "deadline": "2026-11-18",
    "status": "마감",
    "employment": "무기계약직",
-   "is_target": true
-  },
-  {
-   "id": "gojobs:307275",
-   "source": "나라일터",
-   "source_kind": "국가·지자체·공공기관",
-   "url": "https://gojobs.go.kr/apmView.do?empmnsn=307275&menuNo=401",
-   "title": "울산중부경찰서 무기계약직(청사방호직) 채용 공고",
-   "org": "경찰청 울산광역시경찰청 울산중부경찰서",
-   "org_type": "공공기관·지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-02",
-   "deadline": "2026-11-12",
-   "status": "",
-   "employment": "무기계약직",
-   "is_target": true
-  },
-  {
-   "id": "unist:311476",
-   "source": "UNIST",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.unist.ac.kr/unist/etc/notification/employment.do?mode=view&articleNo=311476&article.offset=40&articleLimit=10",
-   "title": "UNIST 자연과학대학 화학과행정실 행정인력(계약직) 채용 공고",
-   "org": "울산과학기술원(UNIST)",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-02",
-   "deadline": "",
-   "status": "",
-   "employment": "기간제·계약직",
    "is_target": true
   },
   {
