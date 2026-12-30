@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30 17:56",
+ "generated_at": "2026-12-31 01:48",
  "days": 60,
- "cutoff": "2026-10-31",
+ "cutoff": "2026-11-01",
  "count": 85,
  "sources": [
   {
@@ -204,7 +204,7 @@
    "category": "",
    "posted": "2026-12-30",
    "deadline": "2027-01-08",
-   "status": "D-9",
+   "status": "D-8",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -333,7 +333,7 @@
    "category": "",
    "posted": "2026-12-29",
    "deadline": "2027-01-07",
-   "status": "D-8",
+   "status": "D-7",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -382,7 +382,7 @@
    "category": "",
    "posted": "2026-12-28",
    "deadline": "2027-01-08",
-   "status": "D-9",
+   "status": "D-8",
    "employment": "기타",
    "is_target": false
   },
@@ -399,7 +399,7 @@
    "category": "",
    "posted": "2026-12-28",
    "deadline": "2027-01-11",
-   "status": "D-12",
+   "status": "D-11",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -464,7 +464,7 @@
    "category": "",
    "posted": "2026-12-23",
    "deadline": "2027-01-05",
-   "status": "D-6",
+   "status": "D-5",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -577,7 +577,7 @@
    "category": "",
    "posted": "2026-12-21",
    "deadline": "2027-01-07",
-   "status": "D-8",
+   "status": "D-7",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -658,7 +658,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2027-01-08",
-   "status": "D-9",
+   "status": "D-8",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -675,7 +675,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2026-12-31",
-   "status": "D-1",
+   "status": "D-DAY",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -875,7 +875,7 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2026-12-31",
-   "status": "D-1",
+   "status": "D-DAY",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -940,7 +940,7 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2027-01-04",
-   "status": "D-5",
+   "status": "D-4",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1086,7 +1086,7 @@
    "category": "",
    "posted": "2026-12-11",
    "deadline": "2027-01-11",
-   "status": "D-12",
+   "status": "D-11",
    "employment": "기간제·계약직",
    "is_target": true
   },
