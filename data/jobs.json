@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31 12:21",
+ "generated_at": "2026-12-31 20:52",
  "days": 60,
  "cutoff": "2026-11-01",
- "count": 307,
+ "count": 308,
  "sources": [
   {
    "source": "잡알리오",
-   "fetched": 86,
-   "kept": 86,
+   "fetched": 89,
+   "kept": 89,
    "dropped_result_notice": 0,
    "note": "중앙 공공기관",
    "error": ""
@@ -38,9 +38,9 @@
   },
   {
    "source": "울산광역시",
-   "fetched": 120,
-   "kept": 60,
-   "dropped_result_notice": 60,
+   "fetched": 119,
+   "kept": 58,
+   "dropped_result_notice": 61,
    "note": "고시공고",
    "error": ""
   },
@@ -63,8 +63,8 @@
   {
    "source": "울산 동구",
    "fetched": 10,
-   "kept": 1,
-   "dropped_result_notice": 9,
+   "kept": 2,
+   "dropped_result_notice": 8,
    "note": "새올 채용공고(링크는 게시판)",
    "error": ""
   },
@@ -110,8 +110,8 @@
   },
   {
    "source": "춘해보건대학교",
-   "fetched": 24,
-   "kept": 24,
+   "fetched": 16,
+   "kept": 16,
    "dropped_result_notice": 0,
    "note": "공지사항 중 채용글",
    "error": ""
@@ -177,6 +177,54 @@
    "is_target": true
   },
   {
+   "id": "alio:308564",
+   "source": "잡알리오",
+   "source_kind": "중앙 공공기관",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308564",
+   "title": "[한국장애인고용공단 울산지사] 체험형 청년인턴 채용 공고",
+   "org": "한국장애인고용공단",
+   "org_type": "공공기관",
+   "location": "울산",
+   "category": "비정규직 외 1",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-07",
+   "status": "진행중",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
+   "id": "alio:308558",
+   "source": "잡알리오",
+   "source_kind": "중앙 공공기관",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308558",
+   "title": "[한국수자원공사] 2027년 상반기 일반직 신입사원 공채",
+   "org": "한국수자원공사",
+   "org_type": "공공기관",
+   "location": "인천 외 14",
+   "category": "정규직",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-14",
+   "status": "진행중",
+   "employment": "정규직",
+   "is_target": false
+  },
+  {
+   "id": "alio:308575",
+   "source": "잡알리오",
+   "source_kind": "중앙 공공기관",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308575",
+   "title": "[한국수자원공사] 2027년 상반기 사무운영직 고졸 신입사원 공채",
+   "org": "한국수자원공사",
+   "org_type": "공공기관",
+   "location": "대전 외 9",
+   "category": "정규직",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-14",
+   "status": "진행중",
+   "employment": "정규직",
+   "is_target": false
+  },
+  {
    "id": "ulju:69219",
    "source": "울주군 채용공고",
    "source_kind": "기초자치단체",
@@ -193,6 +241,22 @@
    "is_target": true
   },
   {
+   "id": "ulsan:2026-2642",
+   "source": "울산광역시 고시공고",
+   "source_kind": "광역자치단체",
+   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/48238.ulsan?mId=001004002000000000&gosiGbn=A",
+   "title": "2027년 외교부 지방청년인재 재외공관 파견사업 울산광역시 추천대상자 모집 공고",
+   "org": "울산광역시 AI혁신산업실 투자정책과",
+   "org_type": "지자체",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-31",
+   "deadline": "",
+   "status": "",
+   "employment": "기타",
+   "is_target": false
+  },
+  {
    "id": "eminwon:eminwon.bukgu.ulsan.kr:45876",
    "source": "울산 북구 채용공고",
    "source_kind": "기초자치단체",
@@ -202,6 +266,23 @@
    "org": "울산 북구 교통행정과",
    "org_type": "지자체",
    "location": "울산 북구",
+   "category": "",
+   "posted": "2026-12-31",
+   "deadline": "",
+   "status": "",
+   "employment": "기간제·계약직",
+   "is_target": true
+  },
+  {
+   "id": "eminwon:eminwon.donggu.ulsan.kr:28990",
+   "source": "울산 동구 채용공고",
+   "source_kind": "기초자치단체",
+   "url": "https://www.donggu.ulsan.kr/donggu/contents/contents.do?mId=4040201",
+   "link_is_board": true,
+   "title": "2027년 노인일자리 전담인력 기간제 근로자 채용 공고",
+   "org": "울산 동구 노인장애인과",
+   "org_type": "지자체",
+   "location": "울산 동구",
    "category": "",
    "posted": "2026-12-31",
    "deadline": "",
@@ -1136,10 +1217,10 @@
    "is_target": false
   },
   {
-   "id": "chunhae:5969",
+   "id": "chunhae:5970",
    "source": "춘해보건대학교",
    "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5969&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxODMmbGV0dGVyX25vPTU5NzQmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5970&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxODMmbGV0dGVyX25vPTU5NzUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
    "title": "[학생처] 제31회 (재)부산진구장학회 장학생 선발계획 공고",
    "org": "춘해보건대학교",
    "org_type": "대학·연구기관",
@@ -1493,7 +1574,7 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2026-12-31",
-   "status": "D-DAY",
+   "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1527,22 +1608,6 @@
    "posted": "2026-12-16",
    "deadline": "2027-01-04",
    "status": "D-4",
-   "employment": "교원·강사·연구직",
-   "is_target": false
-  },
-  {
-   "id": "chunhae:5955",
-   "source": "춘해보건대학교",
-   "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5955&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNjEmbGV0dGVyX25vPTU5NzQmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
-   "title": "[교무처] 2027학년도 1학기 교수 채용 공고(~12.29(화)까지)",
-   "org": "춘해보건대학교",
-   "org_type": "대학·연구기관",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-12-16",
-   "deadline": "2026-12-29",
-   "status": "",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -2467,10 +2532,10 @@
    "is_target": true
   },
   {
-   "id": "chunhae:5964",
+   "id": "chunhae:5965",
    "source": "춘해보건대학교",
    "source_kind": "대학 자체 채용",
-   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5964&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxMDImbGV0dGVyX25vPTU5NzQmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5965&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxMDImbGV0dGVyX25vPTU5NzUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
    "title": "[보건실] 식품의약품안전처, 제14기 의약품안전지킴이 모집 홍보입니다.",
    "org": "춘해보건대학교",
    "org_type": "대학·연구기관",
@@ -4217,38 +4282,6 @@
    "is_target": false
   },
   {
-   "id": "ulsan:2026-2156",
-   "source": "울산광역시 고시공고",
-   "source_kind": "광역자치단체",
-   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47654.ulsan?mId=001004002000000000&gosiGbn=A",
-   "title": "울산광역시립노인요양원 운영 수탁기관 모집 재공고",
-   "org": "울산광역시 복지보건국 보훈노인과",
-   "org_type": "지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-17",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
-  },
-  {
-   "id": "ulsan:2026-2161",
-   "source": "울산광역시 고시공고",
-   "source_kind": "광역자치단체",
-   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47659.ulsan?mId=001004002000000000&gosiGbn=A",
-   "title": "울산광역시 시니어초등학교 운영 수탁기관 모집 재공고",
-   "org": "울산광역시 복지보건국 보훈노인과",
-   "org_type": "지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-17",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
-  },
-  {
    "id": "alio:307099",
    "source": "잡알리오",
    "source_kind": "중앙 공공기관",
@@ -4359,22 +4392,6 @@
    "status": "마감",
    "employment": "기간제·계약직",
    "is_target": true
-  },
-  {
-   "id": "ulsan:2026-2160",
-   "source": "울산광역시 고시공고",
-   "source_kind": "광역자치단체",
-   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47658.ulsan?mId=001004002000000000&gosiGbn=A",
-   "title": "성착취 피해아동.청소년 지원센터 운영 수행기관 모집 공고",
-   "org": "울산광역시 분권인구정책국 여성가족청소년과",
-   "org_type": "지자체",
-   "location": "울산",
-   "category": "",
-   "posted": "2026-11-16",
-   "deadline": "",
-   "status": "",
-   "employment": "기타",
-   "is_target": false
   },
   {
    "id": "junggu:727794",
