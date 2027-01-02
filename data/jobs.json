@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-02 20:56",
+ "generated_at": "2027-01-03 02:48",
  "days": 60,
- "cutoff": "2026-11-03",
- "count": 304,
+ "cutoff": "2026-11-04",
+ "count": 306,
  "sources": [
   {
    "source": "잡알리오",
-   "fetched": 89,
-   "kept": 89,
+   "fetched": 88,
+   "kept": 88,
    "dropped_result_notice": 0,
    "note": "중앙 공공기관",
    "error": ""
@@ -110,11 +110,11 @@
   },
   {
    "source": "춘해보건대학교",
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 24,
+   "kept": 24,
    "dropped_result_notice": 0,
-   "note": "",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ch.ac.kr', port=443): Max retries exceeded with url: /board/board.php?site_id=main&TREE_NO"
+   "note": "공지사항 중 채용글",
+   "error": ""
   },
   {
    "source": "울산과학대학교",
@@ -136,7 +136,7 @@
    "source": "UNIST",
    "fetched": 99,
    "kept": 16,
-   "dropped_result_notice": 37,
+   "dropped_result_notice": 36,
    "note": "채용공고",
    "error": ""
   }
@@ -172,7 +172,7 @@
    "category": "",
    "posted": "2027-01-04",
    "deadline": "2027-01-18",
-   "status": "D-16",
+   "status": "D-15",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -335,7 +335,7 @@
    "category": "",
    "posted": "2026-12-30",
    "deadline": "2027-01-08",
-   "status": "D-6",
+   "status": "D-5",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -498,7 +498,7 @@
    "category": "",
    "posted": "2026-12-29",
    "deadline": "2027-01-07",
-   "status": "D-5",
+   "status": "D-4",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -581,7 +581,7 @@
    "category": "",
    "posted": "2026-12-28",
    "deadline": "2027-01-08",
-   "status": "D-6",
+   "status": "D-5",
    "employment": "기타",
    "is_target": false
   },
@@ -614,7 +614,7 @@
    "category": "",
    "posted": "2026-12-28",
    "deadline": "2027-01-11",
-   "status": "D-9",
+   "status": "D-8",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -922,7 +922,7 @@
    "category": "",
    "posted": "2026-12-23",
    "deadline": "2027-01-05",
-   "status": "D-3",
+   "status": "D-2",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -1245,8 +1245,24 @@
    "category": "",
    "posted": "2026-12-21",
    "deadline": "2027-01-07",
-   "status": "D-5",
+   "status": "D-4",
    "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
+   "id": "chunhae:5971",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5971&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxODMmbGV0dGVyX25vPTU5NzUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[학생처] 제31회 (재)부산진구장학회 장학생 선발계획 공고",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "status": "",
+   "employment": "기타",
    "is_target": false
   },
   {
@@ -1310,7 +1326,7 @@
    "category": "",
    "posted": "2026-12-18",
    "deadline": "2027-01-08",
-   "status": "D-6",
+   "status": "D-5",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1624,7 +1640,39 @@
    "category": "",
    "posted": "2026-12-16",
    "deadline": "2027-01-04",
-   "status": "D-2",
+   "status": "D-1",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
+   "id": "chunhae:5957",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5957&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNTgmbGV0dGVyX25vPTU5NzUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[기획처] 조교 채용 공고(치위생과)(~12/22)",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-22",
+   "status": "",
+   "employment": "교원·강사·연구직",
+   "is_target": false
+  },
+  {
+   "id": "chunhae:5958",
+   "source": "춘해보건대학교",
+   "source_kind": "대학 자체 채용",
+   "url": "https://www.ch.ac.kr/board/board.php?site_id=main&TREE_NO=16087&DEPTH=2&bbs=see&letter_no=5958&data=c2l0ZV9pZD1tYWluJnBhZ2VjbnQ9MCZpZHg9MTQxNjEmbGV0dGVyX25vPTU5NzUmb2Zmc2V0PTAmQm9hcmRrZXk9MjYxMCZTdWJfTm89MCZEQlRhYmxlPWJic19tYWlu||",
+   "title": "[교무처] 2027학년도 1학기 교수 채용 공고(~12.29(화)까지)",
+   "org": "춘해보건대학교",
+   "org_type": "대학·연구기관",
+   "location": "울산",
+   "category": "",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-29",
+   "status": "",
    "employment": "교원·강사·연구직",
    "is_target": false
   },
@@ -1994,7 +2042,7 @@
    "category": "",
    "posted": "2026-12-11",
    "deadline": "2027-01-11",
-   "status": "D-9",
+   "status": "D-8",
    "employment": "기간제·계약직",
    "is_target": true
   },
@@ -5032,22 +5080,6 @@
    "status": "",
    "employment": "공무원(임기제·개방형)",
    "is_target": false
-  },
-  {
-   "id": "alio:306468",
-   "source": "잡알리오",
-   "source_kind": "중앙 공공기관",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=306468",
-   "title": "2026년 하반기 2차 시간선택제 준정규직(장애·보훈) 채용공고",
-   "org": "중소기업은행",
-   "org_type": "공공기관",
-   "location": "서울 외 14",
-   "category": "무기계약직",
-   "posted": "2026-11-03",
-   "deadline": "2026-11-18",
-   "status": "마감",
-   "employment": "무기계약직",
-   "is_target": true
   }
  ]
 }
